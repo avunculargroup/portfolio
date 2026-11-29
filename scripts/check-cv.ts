@@ -46,6 +46,22 @@ const FORBIDDEN: { pattern: RegExp; why: string }[] = [
     why: "LLM evals run on demand; only the deterministic suites are CI-gated",
   },
   {
+    pattern: /Technical product manager\./i,
+    why: "Chris hasn't held that title; describe what he did instead",
+  },
+  {
+    pattern: /Nov 2014/,
+    why: "VTAC started in December 2015",
+  },
+  {
+    pattern: /Owned the FlexiDirect/,
+    why: "he led the build of FlexiDirect, then owned it",
+  },
+  {
+    pattern: /\bdecade\b/i,
+    why: "his delivery experience is about six years, not a decade",
+  },
+  {
     // Assembled so this file can't trip the placeholder build check.
     pattern: new RegExp("\\{\\{" + "FAKE:"),
     why: "placeholder marker",
