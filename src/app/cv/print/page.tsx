@@ -51,9 +51,8 @@ const printSerif = localFont({
 export default function CvPrintPage() {
   return (
     <>
-      {/* White paper for the PDF (the site's warm --paper stays on screen),
-          and no placeholder-banner offset if the build has one switched on. */}
-      <style>{"html,body{background:#fff}body{padding-top:0!important}"}</style>
+      {/* White paper for the PDF (the site's warm --paper stays on screen). */}
+      <style>{"html,body{background:#fff}"}</style>
       <main id="main" className={`${printSans.variable} ${printSerif.variable}`}>
         <CvDocument mode="print" />
       </main>
