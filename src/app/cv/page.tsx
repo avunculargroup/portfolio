@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { CvDocument } from "@/components/cv-document";
-import { PlaceholderBanner } from "@/components/placeholder-banner";
 import { SiteHeader } from "@/components/site-header";
 import { CV, CV_PDF_FILENAME, CV_PDF_PATH, CV_UPDATED } from "@/lib/cv";
 import { SITE } from "@/lib/config";
@@ -16,7 +15,6 @@ export const metadata: Metadata = {
 export default function CvPage() {
   return (
     <>
-      <PlaceholderBanner />
       <SiteHeader />
       <main id="main" className={styles.main}>
         <div className="wrap">
