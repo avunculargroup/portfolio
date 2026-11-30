@@ -45,11 +45,6 @@ const FORBIDDEN: { pattern: RegExp; why: string }[] = [
     pattern: /\bevals?\b[^.;]*\bgated?\b/i,
     why: "LLM evals run on demand; only the deterministic suites are CI-gated",
   },
-  {
-    // Assembled so this file can't trip the placeholder build check.
-    pattern: new RegExp("\\{\\{" + "FAKE:"),
-    why: "placeholder marker",
-  },
 ];
 
 for (const { pattern, why } of FORBIDDEN) {
