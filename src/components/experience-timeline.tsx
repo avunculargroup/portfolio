@@ -54,18 +54,18 @@ const ROLES: Role[] = [
       "Pandemic response. The constraint was almost never technical — it was getting senior people with different operational realities to agree on one course of action, quickly, while government direction changed underneath us.",
   },
   {
-    year: "2014 — 2020",
+    year: "2015 — 2020",
     role: "Project Manager",
     company: "VTAC",
     blurb:
       "Led the build and launch of FlexiDirect, a SaaS platform — pricing, roadmap, and the whole cross-functional mess of shipping something real. I also grew the project management office from one person (me) to six.",
   },
   {
-    year: "2007 — 2014",
+    year: "2007 — 2015",
     role: "Project & operations roles",
     company: "La Trobe · Monash · Melbourne · Swinburne",
     blurb:
-      "A decade in project coordination and student admin. Not glamorous, but it's where I learned how organisations actually work.",
+      "Several years in project coordination and student admin. Not glamorous, but it's where I learned how organisations actually work.",
   },
 ];
 

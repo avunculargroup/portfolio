@@ -56,7 +56,7 @@ export const CV = {
   ],
 
   profile:
-    "Technical product manager. I spent six years in project and product delivery, then five years as a software engineer, and since late 2025 I’ve been building AI agent systems for my own company. Because I’ve done both jobs, I can follow the roadmap and stakeholder conversation and what’s actually being built, and help both sides work towards the same thing. I keep a human in the loop on automated decisions, and I care that what ships is trusted and actually used.",
+    "I spent six years in project and product delivery, then five years as a software engineer, and since late 2025 I’ve been building AI agent systems for my own company. Because I’ve done both jobs, I can follow the roadmap and stakeholder conversation and what’s actually being built, and help both sides work towards the same thing. I keep a human in the loop on automated decisions, and I care that what ships is trusted and actually used.",
 
   build: {
     eyebrow: "Selected build",
@@ -154,11 +154,11 @@ export const CV = {
     {
       org: "VTAC",
       title: "Project Manager (product)",
-      from: "Nov 2014 –",
+      from: "Dec 2015 –",
       to: "Mar 2020",
       place: "Melbourne",
       points: [
-        "Owned the FlexiDirect SaaS application portal as product manager: client discovery, pricing model, roadmap and release, with developers, testers and UX designers.",
+        "Led the build of the FlexiDirect SaaS application portal, then owned it as product manager: client discovery, pricing model, roadmap and release, with developers, testers and UX designers. Ran user acceptance testing.",
         "Ran delivery as a translation layer: iterative for the Agile dev team, milestone-shaped for university clients with fixed admissions deadlines.",
         "Built and led the project management office, growing it from one person to six (2018–2020) and setting its documentation, risk and change practice.",
         "Led proposals, scoping and statements of work, and oversaw tender responses, with senior executives in a consortium where clients were also owners.",
@@ -169,7 +169,7 @@ export const CV = {
       org: "Earlier career",
       title: "",
       from: "2007 –",
-      to: "2014",
+      to: "2015",
       summary:
         "Video production: my own small business, plus camera and editing on community television (2007–08). Then university student administration at Swinburne, Melbourne and Monash, and a project role at La Trobe that led to VTAC.",
     },
@@ -179,7 +179,7 @@ export const CV = {
     {
       label: "Product & delivery",
       items: [
-        "Discovery and requirements elicitation · roadmaps and pricing · executive facilitation · user stories · PMO set-up · proposals and SOWs · Jira · information and interface design",
+        "Discovery and requirements elicitation · roadmaps and pricing · executive facilitation · user stories · user acceptance testing · PMO set-up · proposals and SOWs · Jira and Confluence · information and interface design",
       ],
     },
     {
