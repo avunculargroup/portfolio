@@ -61,11 +61,6 @@ const FORBIDDEN: { pattern: RegExp; why: string }[] = [
     pattern: /\bdecade\b/i,
     why: "his delivery experience is about six years, not a decade",
   },
-  {
-    // Assembled so this file can't trip the placeholder build check.
-    pattern: new RegExp("\\{\\{" + "FAKE:"),
-    why: "placeholder marker",
-  },
 ];
 
 for (const { pattern, why } of FORBIDDEN) {
