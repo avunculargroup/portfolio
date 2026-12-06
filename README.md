@@ -1,6 +1,6 @@
 # Chris Pollard — Portfolio + Live Agent
 
-A recruiter-facing portfolio site whose centrepiece is a **live agent** visitors can ask about Chris's work — grounded in a curated corpus, cited, with the agent's reasoning shown inline as "How I got there." Positioning: **Technical Product Lead — AI** (hands-on engineer who takes LLM agents from demo to production, with a decade of delivery behind it).
+A recruiter-facing portfolio site whose centrepiece is a **live agent** visitors can ask about Chris's work — grounded in a curated corpus, cited, with the agent's reasoning shown inline as "How I got there." Positioning: technical product roles, working between the business and the engineers. Six years of project and product delivery, then five as a software engineer; AI is a plus rather than a requirement.
 
 Built to demonstrate LLM engineering by being one: the same patterns (agent loop, RAG, tool use, guardrails) that Chris ships in production, at a minimal, serverless footprint.
 
