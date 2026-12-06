@@ -11,8 +11,8 @@ export function Hero() {
             portrait; a plain block column from md up (see hero.module.css). */}
         <div className={styles.copy}>
           <div className={styles.heading}>
-            <p className={styles.eyebrow}>Hello, I&rsquo;m</p>
-            <h1 className={styles.name}>Chris Pollard.</h1>
+            <p className={styles.eyebrow}>Hi, I&rsquo;m</p>
+            <h1 className={styles.name}>Chris.</h1>
           </div>
           {/* Availability sits ahead of the prose deliberately: it's the first
               thing a recruiter needs in order to decide whether to keep
