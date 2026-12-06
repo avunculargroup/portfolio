@@ -149,6 +149,7 @@ const RETRIEVAL_FIXTURES: RetrievalFixture[] = [
     name: "signpost — deciding what to build",
     question: "How does Chris decide what to build?",
     expectAnyOf: [
+      "wow-deciding-what-to-build",
       "exp-vtac",
       "project-principles",
       "wow-stakeholders",
