@@ -130,24 +130,37 @@ const RETRIEVAL_FIXTURES: RetrievalFixture[] = [
   },
   /* The signpost rows beneath the answer card ask the agent too. */
   {
+    name: "signpost — business and engineers",
+    question:
+      "How does Chris work between engineers and non-technical stakeholders?",
+    expectAnyOf: [
+      "wow-translation",
+      "story-agile-waterfall",
+      "profile-positioning",
+      "faq-people",
+    ],
+  },
+  {
+    name: "signpost — product ownership",
+    question: "What did Chris own at VTAC?",
+    expectAnyOf: ["exp-vtac", "exp-vtac-pmo", "story-agile-waterfall"],
+  },
+  {
+    name: "signpost — deciding what to build",
+    question: "How does Chris decide what to build?",
+    expectAnyOf: [
+      "wow-deciding-what-to-build",
+      "exp-vtac",
+      "project-principles",
+      "wow-stakeholders",
+      "story-coordinator",
+      "wow-incremental",
+    ],
+  },
+  {
     name: "signpost — routing",
     question: "Why did business-mono move from a coordinator agent to workflows?",
     expectAnyOf: ["project-coordination", "story-coordinator"],
-  },
-  {
-    name: "signpost — retrieval",
-    question: "How does retrieval work in business-mono?",
-    expectAnyOf: ["project-retrieval", "project-overview"],
-  },
-  {
-    name: "signpost — suspend/resume",
-    question: "How does the system pause mid-workflow to ask a human?",
-    expectAnyOf: ["project-elicitation", "project-approvals"],
-  },
-  {
-    name: "signpost — safety and compliance",
-    question: "How does the system stay safe and compliant?",
-    expectAnyOf: ["faq-safety", "project-compliance", "project-approvals"],
   },
   {
     name: "signpost — team codebase",
@@ -157,6 +170,23 @@ const RETRIEVAL_FIXTURES: RetrievalFixture[] = [
       "exp-beyond",
       "exp-beyond-mapconfig",
     ],
+  },
+  /* Former signpost rows (Dec 2026 rebalance). No longer on the page, but a
+     visitor can still type them. */
+  {
+    name: "retrieval",
+    question: "How does retrieval work in business-mono?",
+    expectAnyOf: ["project-retrieval", "project-overview"],
+  },
+  {
+    name: "suspend/resume",
+    question: "How does the system pause mid-workflow to ask a human?",
+    expectAnyOf: ["project-elicitation", "project-approvals"],
+  },
+  {
+    name: "safety and compliance",
+    question: "How does the system stay safe and compliant?",
+    expectAnyOf: ["faq-safety", "project-compliance", "project-approvals"],
   },
   {
     name: "legacy code",

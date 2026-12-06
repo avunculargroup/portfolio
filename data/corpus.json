@@ -33,7 +33,8 @@
       "29 Nov 2026: Chris confirmed he was asked to get FlexiDirect built and led its build (delivery, not code) before owning it, and that he ran UAT at VTAC. exp-vtac updated. Added skills-product-practice (UAT run at VTAC; involved in usability testing but hasn't run it; Jira at VTAC and Juvare, Confluence at Juvare). Run `npm run embed` before merging.",
       "30 Nov 2026: new positioning line 'Project manager, then software engineer. Most useful in the middle.' replaces 'I take LLM agents from demo to production' on the hero, OG image, site description and CV thesis. profile-summary no longer opens with 'technical product manager'. Run `npm run embed` before merging.",
       "2 Dec 2026: Chris confirmed the VTAC PMO was a multidisciplinary team, not just project managers: project managers, a business analyst, UX staff and a partnerships manager reported directly to him, plus contractors. Updated exp-vtac-pmo, story-pmo-growth and faq-leadership, with tags. Run `npm run embed` before merging; the CV and LinkedIn should say the same.",
-      "4 Dec 2026: from a code review of business-mono. Build start moved to early 2026 (the repo starts March 2026; earlier work was in other repos) in profile-summary, exp-bts, project-overview, scale-ownership and the three business-mono stories. project-overview and project-ingestion now cover the full range of routines (market data, filings, papers, report monitoring). The recorder (calls and meetings) is partly built and has never been used. Added project-principles, project-content-workflows and project-client-apps (Minute and the demo app, in development, not public). Inventory in claude/business-mono-workflows.md. Run `npm run embed` before merging."
+      "4 Dec 2026: from a code review of business-mono. Build start moved to early 2026 (the repo starts March 2026; earlier work was in other repos) in profile-summary, exp-bts, project-overview, scale-ownership and the three business-mono stories. project-overview and project-ingestion now cover the full range of routines (market data, filings, papers, report monitoring). The recorder (calls and meetings) is partly built and has never been used. Added project-principles, project-content-workflows and project-client-apps (Minute and the demo app, in development, not public). Inventory in claude/business-mono-workflows.md. Run `npm run embed` before merging.",
+      "Dec 2026: added wow-deciding-what-to-build for the 'Deciding what to build' signpost row. It restates facts from exp-vtac, wow-stakeholders, project-principles, story-coordinator and wow-incremental; no new claims. Re-embedded."
     ],
     "categoryNotes": {
       "story": "Concrete, dated examples for behavioural questions ('tell me about a time'). Deliberately separated from experience so retrieval doesn't surface 2007 anecdotes when someone asks what Chris does now. Always keep the date in the text."
@@ -1192,6 +1193,27 @@
         "design thinking",
         "freelance",
         "ways of working"
+      ]
+    },
+    {
+      "id": "wow-deciding-what-to-build",
+      "title": "How Chris decides what to build",
+      "category": "ways-of-working",
+      "url": "https://www.linkedin.com/in/chris-pollard-au",
+      "text": "How Chris decides what to build draws on both halves of his career. At VTAC he owned FlexiDirect from client discovery and pricing model to roadmap and release, so the commercial conversation and the technical one sat with the same person, in a consortium where clients were also owners and competing interests were normal, and the team shipped against strategic goals. In business-mono the rule is deterministic before LLM: an agent goes in only where a task is genuinely open-ended, and most of the system ended up as workflows rather than routed through a coordinator agent, because workflows were more reliable for most jobs. He adds pieces one at a time, user-tests before changing a workflow, and keeps human approval on anything that leaves the business.",
+      "tags": [
+        "ways of working",
+        "how do you decide what to build",
+        "prioritisation",
+        "product decisions",
+        "roadmap",
+        "vtac",
+        "flexidirect",
+        "business-mono",
+        "where to use ai",
+        "agents vs workflows",
+        "deterministic before llm",
+        "human approval"
       ]
     },
     {
