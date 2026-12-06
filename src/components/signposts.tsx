@@ -9,38 +9,38 @@ import styles from "./signposts.module.css";
  *
  * Every `query` is covered by a retrieval eval in scripts/eval.ts; re-check
  * there before changing one (same rule as AskConsole's examples).
+ *
+ * Rows lead with product and delivery, then the build, to match the hero.
  */
 const SIGNPOSTS = [
   {
-    topic: "Agent orchestration and routing",
+    topic: "Working between business and engineers",
     where:
-      "Started with a coordinator agent. Most of it now runs as workflows.",
+      "Agile developers on one side, university clients expecting waterfall on the other.",
+    query:
+      "How does Chris work between engineers and non-technical stakeholders?",
+  },
+  {
+    topic: "Product ownership",
+    where:
+      "Led the FlexiDirect build at VTAC, then owned it from discovery and pricing to release.",
+    query: "What did Chris own at VTAC?",
+  },
+  {
+    topic: "Deciding what to build",
+    where:
+      "Prioritisation calls at VTAC, and where AI does and doesn't go in business-mono.",
+    query: "How does Chris decide what to build?",
+  },
+  {
+    topic: "Agents, workflows and human approval",
+    where:
+      "Started with a coordinator agent. Most of it now runs as workflows, and anything that leaves the business waits for a person.",
     query: "Why did business-mono move from a coordinator agent to workflows?",
     link: {
       href: "https://github.com/avunculargroup/business-mono",
       label: "Architecture overview in the repo",
     },
-  },
-  {
-    topic: "Retrieval design",
-    where: "Vector, graph and full-text search sitting side by side.",
-    query: "How does retrieval work in business-mono?",
-    link: {
-      href: "https://github.com/avunculargroup/business-mono",
-      label: "packages/db/src/rpc/",
-    },
-  },
-  {
-    topic: "Human-in-the-loop control flow",
-    where:
-      "The business analyst agent runs multi-round elicitation, pausing mid-workflow with suspend/resume.",
-    query: "How does the system pause mid-workflow to ask a human?",
-  },
-  {
-    topic: "Safety and governance",
-    where:
-      "Approval graduation, and Lex — the compliance agent that reviews advice against AFSL rules and never auto-approves.",
-    query: "How does the system stay safe and compliant?",
   },
   {
     topic: "Code written in a team",
