@@ -30,7 +30,10 @@
       "27 Nov 2026: made the late-2025 business-mono start findable: added it to project-overview and scale-ownership (replacing the undated 'sustained development' line) and added start-date / how-long tags to project-overview, exp-bts, profile-summary and scale-ownership. Run `npm run embed` before merging.",
       "27 Nov 2026: edu reworded so PRINCE2's lapsed status comes before anything else said about it (the agent dropped 'now lapsed' when listing qualifications). Run `npm run embed` before merging.",
       "27 Nov 2026: Chris corrected his delivery experience to six years, not a decade. Updated profile-summary and faq-experience. faq-people reworded to name the roles without a year count.",
-      "29 Nov 2026: Chris confirmed he was asked to get FlexiDirect built and led its build (delivery, not code) before owning it, and that he ran UAT at VTAC. exp-vtac updated. Added skills-product-practice (UAT run at VTAC; involved in usability testing but hasn't run it; Jira at VTAC and Juvare, Confluence at Juvare). Run `npm run embed` before merging."
+      "29 Nov 2026: Chris confirmed he was asked to get FlexiDirect built and led its build (delivery, not code) before owning it, and that he ran UAT at VTAC. exp-vtac updated. Added skills-product-practice (UAT run at VTAC; involved in usability testing but hasn't run it; Jira at VTAC and Juvare, Confluence at Juvare). Run `npm run embed` before merging.",
+      "30 Nov 2026: new positioning line 'Project manager, then software engineer. Most useful in the middle.' replaces 'I take LLM agents from demo to production' on the hero, OG image, site description and CV thesis. profile-summary no longer opens with 'technical product manager'. Run `npm run embed` before merging.",
+      "2 Dec 2026: Chris confirmed the VTAC PMO was a multidisciplinary team, not just project managers: project managers, a business analyst, UX staff and a partnerships manager reported directly to him, plus contractors. Updated exp-vtac-pmo, story-pmo-growth and faq-leadership, with tags. Run `npm run embed` before merging; the CV and LinkedIn should say the same.",
+      "4 Dec 2026: from a code review of business-mono. Build start moved to early 2026 (the repo starts March 2026; earlier work was in other repos) in profile-summary, exp-bts, project-overview, scale-ownership and the three business-mono stories. project-overview and project-ingestion now cover the full range of routines (market data, filings, papers, report monitoring). The recorder (calls and meetings) is partly built and has never been used. Added project-principles, project-content-workflows and project-client-apps (Minute and the demo app, in development, not public). Inventory in claude/business-mono-workflows.md. Run `npm run embed` before merging."
     ],
     "categoryNotes": {
       "story": "Concrete, dated examples for behavioural questions ('tell me about a time'). Deliberately separated from experience so retrieval doesn't surface 2007 anecdotes when someone asks what Chris does now. Always keep the date in the text."
@@ -42,7 +45,7 @@
       "title": "Who Chris is",
       "category": "profile",
       "url": "https://www.linkedin.com/in/chris-pollard-au",
-      "text": "Chris Pollard is a Melbourne-based technical product manager who works in the gap between the business and the engineers. He has six years of project and product delivery behind him, then five years as a software engineer, and since late 2025 he has been building AI agent systems for his own company. That mix means he can usually follow both sides of the conversation, from roadmap and stakeholders through to what is actually being built.",
+      "text": "Chris Pollard is a Melbourne-based project manager, then software engineer, who is most useful in the middle, between the business and the engineers. He has six years of project and product delivery behind him, then five years as a software engineer, and since early 2026 he has been building AI agent systems for his own company. That mix means he can usually follow both sides of the conversation, from roadmap and stakeholders through to what is actually being built.",
       "tags": [
         "chris pollard",
         "who",
@@ -56,7 +59,7 @@
         "how long",
         "ai agents",
         "timeline",
-        "since late 2025"
+        "since early 2026"
       ]
     },
     {
@@ -99,7 +102,7 @@
       "title": "Bitcoin Treasury Solutions — Co-founder & Principal Engineer",
       "category": "experience",
       "url": "https://www.linkedin.com/in/chris-pollard-au",
-      "text": "Bitcoin Treasury Solutions — Co-founder and Principal Engineer (March 2025 to present, Melbourne). The company delivers structured bitcoin training for professionals, SMEs and individuals. Chris set up Avuncular Group Pty Ltd, the company behind it, runs its strategy and administration, and brought Carolyn Crawford on as co-founder; she leads the commercial and training side. Chris owns the technology end to end, including business-mono, the agent platform behind the business. He began building it in late 2025. The business is pre-revenue, so he is used to thinking through business problems and the trade-offs in what to build.",
+      "text": "Bitcoin Treasury Solutions — Co-founder and Principal Engineer (March 2025 to present, Melbourne). The company delivers structured bitcoin training for professionals, SMEs and individuals. Chris set up Avuncular Group Pty Ltd, the company behind it, runs its strategy and administration, and brought Carolyn Crawford on as co-founder; she leads the commercial and training side. Chris owns the technology end to end, including business-mono, the agent platform behind the business. He began building it in early 2026. The business is pre-revenue, so he is used to thinking through business problems and the trade-offs in what to build.",
       "tags": [
         "bitcoin treasury solutions",
         "co-founder",
@@ -118,7 +121,7 @@
         "start date",
         "when did he start",
         "business-mono timeline",
-        "late 2025"
+        "early 2026"
       ]
     },
     {
@@ -335,7 +338,7 @@
       "title": "business-mono — overview",
       "category": "project",
       "url": "https://github.com/avunculargroup/business-mono",
-      "text": "business-mono is a production operations platform Chris built single-handedly as the system behind Bitcoin Treasury Solutions, where he is co-founder and principal engineer. He began building it in late 2025. It monitors news and podcast sources, analyses and stores what is useful in a searchable knowledge base, and runs the curation workflows built on top of it, including a daily news email. A Mastra server runs the agents and workflows, all sharing one Supabase database; a Next.js 15 app handles dashboards and human approvals. It began as a hub-and-spoke design around a coordinator agent (Simon), but most of it now runs as structured workflows.",
+      "text": "business-mono is a production operations platform Chris built single-handedly as the system behind Bitcoin Treasury Solutions, where he is co-founder and principal engineer. He began building it in early 2026, after earlier work in other repositories. It monitors news, podcasts, market data, company filings and research papers, judges what is useful, stores it in a searchable knowledge base, and runs the workflows built on top: a daily news email, a daily market report, newsletters, and social posts in each founder's voice. A Mastra server runs the agents and workflows, all sharing one Supabase database; a Next.js 15 app handles dashboards and human approvals. It began as a hub-and-spoke design around a coordinator agent (Simon), but most of it now runs as structured workflows.",
       "tags": [
         "business-mono",
         "project",
@@ -350,7 +353,12 @@
         "start date",
         "when did he start",
         "timeline",
-        "late 2025"
+        "early 2026",
+        "market data",
+        "company filings",
+        "research papers",
+        "market report",
+        "social posts"
       ]
     },
     {
@@ -442,7 +450,7 @@
       "title": "Ingestion: news and podcast monitoring",
       "category": "project",
       "url": "https://github.com/avunculargroup/business-mono",
-      "text": "The platform monitors news and podcast sources, analyses what comes in, and stores what is useful in the same knowledge base the agents and workflows retrieve from. That material feeds the curation workflows, including a daily news email that summarises the relevant stories with headline links. Chris can also send input to Simon, the coordinator agent, over Signal; that still works, but it is no longer the main way the system is used. Taking in phone calls and meetings is on the roadmap but not built yet.",
+      "text": "Most of business-mono's scheduled routines run unattended: ingesting news from email newsletters and source scans, podcasts, economic and on-chain market indicators, company filings (including EDGAR) into treasury ledgers, academic papers through OpenAlex and Crossref, and watched web pages and PDF reports. Everything that arrives is stored; a scoring rubric decides what is worth attention, not what gets in. Chris can also send input to Simon, the coordinator agent, over Signal, though that is no longer the main way the system is used. A recorder workflow for phone calls and meetings is partly built but has never been used.",
       "tags": [
         "ingestion",
         "news",
@@ -454,9 +462,77 @@
         "signal",
         "messaging",
         "input",
-        "roadmap",
+        "market data",
         "phone calls",
-        "meetings"
+        "meetings",
+        "indicators",
+        "company filings",
+        "edgar",
+        "research papers",
+        "openalex",
+        "pdf monitoring",
+        "recorder"
+      ]
+    },
+    {
+      "id": "project-principles",
+      "title": "How business-mono decides where AI goes",
+      "category": "project",
+      "url": "https://github.com/avunculargroup/business-mono",
+      "text": "The rule that runs through business-mono is deterministic before LLM. Facts and structured rows are saved before any model narrates them, so a slow or wrong model costs a narration rather than a record. Agents appear only where a task is genuinely open-ended, such as reading events out of a filing; scores are composed in code rather than taken from the model, and numeric checks are code, because a validator that can hallucinate is not a validator. Compliance checks fail closed, and human approval sits at publication rather than at ingest.",
+      "tags": [
+        "design principles",
+        "deterministic before llm",
+        "where to use ai",
+        "agents vs workflows",
+        "validation",
+        "compliance",
+        "fail closed",
+        "human approval",
+        "process design",
+        "how do you decide what to build",
+        "business-mono"
+      ]
+    },
+    {
+      "id": "project-content-workflows",
+      "title": "Content workflows and human gates",
+      "category": "project",
+      "url": "https://github.com/avunculargroup/business-mono",
+      "text": "Several business-mono workflows produce content, each with a person signing off. The newsletter workflow pauses twice, once to approve the story shortlist and once to approve the assembled draft. A campaign workflow plans a strategy and its schedule across two approval gates, then writes each post per platform and account behind a third. A daily routine drafts LinkedIn and X posts in each founder's voice, runs a deterministic check for machine-sounding phrasing, has the compliance agent classify advice risk, and emails the founder to review. The daily market report computes its findings in code and only uses a model to narrate them.",
+      "tags": [
+        "content",
+        "newsletter",
+        "social posts",
+        "campaigns",
+        "human approval",
+        "gates",
+        "suspend",
+        "resume",
+        "voice",
+        "compliance",
+        "market report",
+        "business-mono"
+      ]
+    },
+    {
+      "id": "project-client-apps",
+      "title": "Minute and the demo app",
+      "category": "project",
+      "url": "https://github.com/avunculargroup/business-mono",
+      "text": "Two front ends sit on top of business-mono, both in development and not public yet. Minute is an invite-only subscription app for Australian CFOs and SMSF trustees (people who run their own super fund), and the first part of BTS anyone outside the founding team will log into. Because BTS gives no financial advice and holds no AFS authorisation, the app's structure is built to keep it that way. A separate demo app runs the platform on invented data, to show the approval loop and compliance gate to people who cannot see the real system.",
+      "tags": [
+        "minute",
+        "client app",
+        "demo app",
+        "cfos",
+        "smsf trustees",
+        "superannuation",
+        "product",
+        "in development",
+        "not advice",
+        "compliance",
+        "business-mono"
       ]
     },
     {
@@ -563,7 +639,7 @@
       "title": "Scale and ownership",
       "category": "scale",
       "url": "https://github.com/avunculargroup/business-mono",
-      "text": "business-mono is a genuinely solo build: the coordinator, the specialist agents, the workflows, the ingestion pipelines and the web app were all architected and shipped by one person, across a Turborepo monorepo with CI-gated test suites. He began building it in late 2025 and has developed it steadily since rather than in a single burst, and it runs every day, though most of its output is used inside the business rather than sent to customers. The repository is public, so the scope can be inspected rather than taken on trust.",
+      "text": "business-mono is a genuinely solo build: the coordinator, the specialist agents, the workflows, the ingestion pipelines and the web app were all architected and shipped by one person, across a Turborepo monorepo with CI-gated test suites. He began building it in early 2026 and has developed it steadily since rather than in a single burst, and it runs every day, though most of its output is still used inside the business; a client app is in development but not public yet. The repository is public, so the scope can be inspected rather than taken on trust.",
       "tags": [
         "scale",
         "solo",
@@ -575,7 +651,7 @@
         "public repo",
         "verifiable",
         "timeline",
-        "late 2025"
+        "early 2026"
       ]
     },
     {
@@ -652,7 +728,7 @@
       "title": "Has he shipped to production?",
       "category": "faq",
       "url": "https://github.com/avunculargroup/business-mono",
-      "text": "Yes. business-mono is a live, deployed system that runs every day, not a demo — built and shipped solo, with agents on Railway, the web app on Vercel and a CI-gated test suite. Most of its output is used inside the business rather than sent to customers, and anything that does leave the business goes through human approval.",
+      "text": "Yes. business-mono is a live, deployed system that runs every day, not a demo — built and shipped solo, with agents on Railway, the web app on Vercel and a CI-gated test suite. Most of its output is used inside the business rather than sent to customers (a client app is in development but not public yet), and anything that does leave the business goes through human approval.",
       "tags": [
         "production",
         "shipped",
@@ -716,13 +792,19 @@
       "title": "VTAC — building and leading the project management office",
       "category": "experience",
       "url": "https://www.linkedin.com/in/chris-pollard-au",
-      "text": "Alongside managing product at VTAC, Chris ran the project management office, which he grew from one person to six full-time staff between 2018 and 2020. He set the practice up as well as staffing it, using PRINCE2, in which he qualified as a Practitioner in 2016 (the certification has since lapsed): documentation standards, risk and change management, and coordination across developers, testers and UX. It is the clearest example of him leading people, not just delivery.",
+      "text": "Alongside managing product at VTAC, Chris ran the project management office, which he grew from one person to six full-time staff between 2018 and 2020. It was a mixed team, all reporting directly to him: project managers, a business analyst, UX staff and a partnerships manager, plus contractors. He set the practice up as well as staffing it, using PRINCE2, in which he qualified as a Practitioner in 2016 (the certification has since lapsed): documentation standards, risk and change management, and coordination across developers, testers and UX. It is the clearest example of him leading people, not just delivery.",
       "tags": [
         "vtac",
         "pmo",
         "leadership",
         "team",
         "managed people",
+        "direct reports",
+        "multidisciplinary",
+        "business analyst",
+        "ux",
+        "partnerships",
+        "contractors",
         "project management office",
         "grew team",
         "prince2",
@@ -808,7 +890,7 @@
       "title": "Example — growing a project office from one to six",
       "category": "story",
       "url": "https://www.linkedin.com/in/chris-pollard-au",
-      "text": "Example (VTAC, 2018–2020). Chris took a project management office that was one person — him — and grew it to six full-time staff over two years, defining how the practice worked as it scaled: documentation, risk and change management grounded in PRINCE2 (he qualified as a Practitioner in 2016; the certification has since lapsed), and how project managers interfaced with an in-house full-stack team building both B2C and B2B applications. Useful answer to 'has he built anything beyond his own output?'",
+      "text": "Example (VTAC, 2018–2020). Chris took a project management office that was one person — him — and grew it to six full-time staff over two years: project managers, a business analyst, UX staff and a partnerships manager, all reporting directly to him, with contractors alongside. He defined how the practice worked as it scaled: documentation, risk and change management grounded in PRINCE2 (he qualified as a Practitioner in 2016; the certification has since lapsed), and how the team interfaced with an in-house full-stack team building both B2C and B2B applications. Useful answer to 'has he built anything beyond his own output?' or 'has he led a multidisciplinary team?'",
       "tags": [
         "example",
         "story",
@@ -819,7 +901,9 @@
         "pmo",
         "vtac",
         "hiring",
-        "prince2"
+        "prince2",
+        "multidisciplinary",
+        "direct reports"
       ]
     },
     {
@@ -882,7 +966,7 @@
       "title": "Example — catching what tests miss by reading the output",
       "category": "story",
       "url": "https://github.com/avunculargroup/business-mono",
-      "text": "Example (business-mono, late 2025–2026). One of Chris's first workflows produces a daily news email: it takes stories collected and judged in the knowledge base and turns them into a summary with headline links. Live feeds kept surfacing problems that are easy to miss unless you read the output — once, a headline arrived with a raw HTML entity ('&amp;') in it. He only caught it because he reads the email every day; he fixed how headlines are parsed and added the case to the tests. Good answer to 'how do you monitor and tune an agent system once it's live?'",
+      "text": "Example (business-mono, 2026). One of Chris's first workflows produces a daily news email: it takes stories collected and judged in the knowledge base and turns them into a summary with headline links. Live feeds kept surfacing problems that are easy to miss unless you read the output — once, a headline arrived with a raw HTML entity ('&amp;') in it. He only caught it because he reads the email every day; he fixed how headlines are parsed and added the case to the tests. Good answer to 'how do you monitor and tune an agent system once it's live?'",
       "tags": [
         "example",
         "story",
@@ -901,7 +985,7 @@
       "title": "Example — the agent that wasn't needed",
       "category": "story",
       "url": "https://github.com/avunculargroup/business-mono",
-      "text": "Example (business-mono, late 2025–2026). Chris designed a coordinator agent as the front door to the whole system, routing every request to specialist agents. In practice it ended up doing far less than planned: most of the platform now runs as structured workflows, because for most jobs a workflow was more reliable and easier to reason about. Good answer to 'tell me about a design decision that didn't work out' or 'when should you not use an agent?'",
+      "text": "Example (business-mono, 2026). Chris designed a coordinator agent as the front door to the whole system, routing every request to specialist agents. In practice it ended up doing far less than planned: most of the platform now runs as structured workflows, because for most jobs a workflow was more reliable and easier to reason about. Good answer to 'tell me about a design decision that didn't work out' or 'when should you not use an agent?'",
       "tags": [
         "example",
         "story",
@@ -921,7 +1005,7 @@
       "title": "Example — debugging the dull things first",
       "category": "story",
       "url": "https://github.com/avunculargroup/business-mono",
-      "text": "Example (business-mono, late 2025–2026). A recurring lesson from running the platform: plenty of debugging sessions end in the same place — a provider account out of credit. It taught Chris to check the unglamorous causes first before assuming the model or the prompt is at fault.",
+      "text": "Example (business-mono, 2026). A recurring lesson from running the platform: plenty of debugging sessions end in the same place — a provider account out of credit. It taught Chris to check the unglamorous causes first before assuming the model or the prompt is at fault.",
       "tags": [
         "example",
         "story",
@@ -953,7 +1037,7 @@
       "title": "Has he led a team?",
       "category": "faq",
       "url": "https://www.linkedin.com/in/chris-pollard-au",
-      "text": "Yes, though it's worth being precise about which kind. He built and led VTAC's project management office, growing it from one person to six between 2018 and 2020, and at Juvare he mentored newer developers locally and remotely, supervised onboarding, and led the rollout of a code-review system. business-mono, by contrast, is a solo build — the evidence there is architectural ownership and the ability to carry a whole system alone, not headcount.",
+      "text": "Yes, though it's worth being precise about which kind. He built and led VTAC's project management office, growing it from one person to six full-time staff between 2018 and 2020. It was a mixed team reporting directly to him (project managers, a business analyst, UX staff and a partnerships manager), plus contractors. At Juvare he mentored newer developers locally and remotely, supervised onboarding, and led the rollout of a code-review system. business-mono, by contrast, is a solo build — the evidence there is architectural ownership and the ability to carry a whole system alone, not headcount.",
       "tags": [
         "leadership",
         "management",
@@ -961,6 +1045,8 @@
         "mentoring",
         "seniority",
         "solo",
+        "direct reports",
+        "multidisciplinary",
         "faq"
       ]
     },
