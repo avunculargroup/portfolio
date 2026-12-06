@@ -25,7 +25,8 @@ const noticeAwareFetch: typeof fetch = async (input, init) => {
     "The agent isn't reachable right now. Everything else on this page still works.";
   try {
     const body = (await response.clone().json()) as { message?: string };
-    if (typeof body.message === "string" && body.message) message = body.message;
+    if (typeof body.message === "string" && body.message)
+      message = body.message;
   } catch {
     // Non-JSON error body — keep the generic copy.
   }
@@ -43,6 +44,38 @@ export function AskSection({
 }) {
   const [question, setQuestion] = useState<string | null>(null);
   const [offlineNotice, setOfflineNotice] = useState<string | null>(null);
+  const answerRef = useRef<HTMLDivElement>(null);
+
+  /* Every prompt button on the page funnels through `ask`, and the answer
+     streams into one card. Bring that card into view (not the input: the
+     visitor asked for an answer, not a text box) — but only when its top is
+     off-screen, so the chips beside it on desktop don't jolt the page.
+     Focus follows for keyboard users, whose clicked button has just gone
+     disabled. Reduced motion jumps instead of gliding. */
+  const revealAnswer = useCallback(() => {
+    requestAnimationFrame(() => {
+      const card = answerRef.current;
+      if (!card) return;
+      const top = card.getBoundingClientRect().top;
+      const header =
+        parseFloat(
+          getComputedStyle(document.documentElement).getPropertyValue(
+            "--header-h",
+          ),
+        ) || 0;
+      const inView = top >= header && top < window.innerHeight * 0.6;
+      if (!inView) {
+        const reduce = window.matchMedia(
+          "(prefers-reduced-motion: reduce)",
+        ).matches;
+        card.scrollIntoView({
+          behavior: reduce ? "auto" : "smooth",
+          block: "start",
+        });
+      }
+      card.focus({ preventScroll: true });
+    });
+  }, []);
 
   const transport = useMemo(
     () =>
@@ -95,14 +128,16 @@ export function AskSection({
         setOfflineNotice(
           "The live agent is offline in this deployment — no API key is configured. Everything below is the same ground it would cover, and it's all real.",
         );
+        revealAnswer();
         return;
       }
       clearError();
       setOfflineNotice(null);
       setQuestion(text);
       void sendMessage({ text });
+      revealAnswer();
     },
-    [agentAvailable, clearError, sendMessage],
+    [agentAvailable, clearError, sendMessage, revealAnswer],
   );
 
   /* "Ask the agent about this" links on /cv land here as /?ask=<id>#ask.
@@ -141,10 +176,20 @@ export function AskSection({
 
         <div className={styles.grid}>
           <div className={styles.card}>
-            <AskConsole onAsk={ask} onPitch={pitch} busy={streaming} disabled={false} />
+            <AskConsole
+              onAsk={ask}
+              onPitch={pitch}
+              busy={streaming}
+              disabled={false}
+            />
           </div>
 
-          <div className={styles.card}>
+          <div
+            ref={answerRef}
+            tabIndex={-1}
+            aria-label="Answer"
+            className={`${styles.card} ${styles.answerCard}`}
+          >
             {hasAsked ? (
               <>
                 <Dossier
@@ -180,7 +225,12 @@ export function AskSection({
 
         {/* Inside the section rather than a sibling of it: the rows pre-fill
             the console above, so they need the same `ask` callback. */}
-        <Signposts onAsk={ask} disabled={!agentAvailable || streaming} />
+        <Signposts
+          onAsk={ask}
+          onReveal={revealAnswer}
+          activeQuery={question}
+          disabled={!agentAvailable || streaming}
+        />
       </div>
     </section>
   );

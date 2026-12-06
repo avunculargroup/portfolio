@@ -87,6 +87,11 @@
   border-color: var(--signal);
 }
 
+.asked {
+  background: transparent;
+  border-color: var(--signal);
+}
+
 .ask:disabled {
   opacity: 0.55;
   cursor: not-allowed;

@@ -55,9 +55,15 @@ const SIGNPOSTS = [
 
 export function Signposts({
   onAsk,
+  onReveal,
+  activeQuery,
   disabled,
 }: {
   onAsk: (question: string) => void;
+  /** Scrolls back to the answer card without re-asking. */
+  onReveal: () => void;
+  /** The question currently in the answer card, if any. */
+  activeQuery: string | null;
   /** Mirrors the console: no live agent, no ask buttons — links still work. */
   disabled: boolean;
 }) {
@@ -65,34 +71,49 @@ export function Signposts({
     <div className={styles.wrap}>
       <p className={styles.heading}>Not sure what to ask?</p>
       <ul className={styles.list}>
-        {SIGNPOSTS.map((signpost) => (
-          <li key={signpost.topic} className={styles.row}>
-            <p className={styles.topic}>{signpost.topic}</p>
-            <div className={styles.detail}>
-              <p className={styles.where}>{signpost.where}</p>
-              <div className={styles.actions}>
-                <button
-                  type="button"
-                  className={styles.ask}
-                  onClick={() => onAsk(signpost.query)}
-                  disabled={disabled}
-                >
-                  Ask the agent
-                </button>
-                {"link" in signpost && signpost.link ? (
-                  <a
-                    className={styles.link}
-                    href={signpost.link.href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    {signpost.link.label} ↗
-                  </a>
-                ) : null}
+        {SIGNPOSTS.map((signpost) => {
+          /* The row whose answer is showing becomes a way back to it,
+             rather than a button that would spend another request. */
+          const active = activeQuery === signpost.query;
+          return (
+            <li key={signpost.topic} className={styles.row}>
+              <p className={styles.topic}>{signpost.topic}</p>
+              <div className={styles.detail}>
+                <p className={styles.where}>{signpost.where}</p>
+                <div className={styles.actions}>
+                  {active ? (
+                    <button
+                      type="button"
+                      className={`${styles.ask} ${styles.asked}`}
+                      onClick={onReveal}
+                    >
+                      See the answer ↑
+                    </button>
+                  ) : (
+                    <button
+                      type="button"
+                      className={styles.ask}
+                      onClick={() => onAsk(signpost.query)}
+                      disabled={disabled}
+                    >
+                      Ask the agent
+                    </button>
+                  )}
+                  {"link" in signpost && signpost.link ? (
+                    <a
+                      className={styles.link}
+                      href={signpost.link.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      {signpost.link.label} ↗
+                    </a>
+                  ) : null}
+                </div>
               </div>
-            </div>
-          </li>
-        ))}
+            </li>
+          );
+        })}
       </ul>
     </div>
   );
