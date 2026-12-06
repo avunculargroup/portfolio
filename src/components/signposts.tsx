@@ -13,8 +13,9 @@ import styles from "./signposts.module.css";
 const SIGNPOSTS = [
   {
     topic: "Agent orchestration and routing",
-    where: "One coordinator, nine specialists, one audit trail.",
-    query: "How does the coordinator route work to the specialist agents?",
+    where:
+      "Started with a coordinator agent. Most of it now runs as workflows.",
+    query: "Why did business-mono move from a coordinator agent to workflows?",
     link: {
       href: "https://github.com/avunculargroup/business-mono",
       label: "Architecture overview in the repo",

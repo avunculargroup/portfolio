@@ -25,12 +25,11 @@ export function Hero() {
               to test — so it sits directly under the greeting, and the intro
               below it supplies the evidence rather than the pitch. */}
           <p className={styles.thesis}>
-            I take LLM agents from demo to production.
+            Project manager, then software engineer. Most useful in the middle.
           </p>
           <p className={styles.intro}>
-            Two years embedded with Australian state government agencies,
-            running requirements and shipping the result. Six years of product
-            and delivery behind it. This site is one of the systems — ask it
+            Since early 2026 I&rsquo;ve been building AI agents and workflows
+            for my own company. This site runs a small one too, so ask it
             something real.
           </p>
           <div className={styles.ctas}>
@@ -38,7 +37,7 @@ export function Hero() {
               Ask me something ↓
             </a>
             <a href="#work" className={styles.ctaSecondary}>
-              See what I&rsquo;ve built
+              See the work
             </a>
           </div>
         </div>

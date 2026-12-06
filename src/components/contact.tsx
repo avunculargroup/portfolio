@@ -9,13 +9,12 @@ export function Contact() {
         <div className={styles.contact}>
           <div>
             <p className={styles.eyebrow}>Get in touch</p>
-            {/* Keeps the AI anchor and adds the adoption/stakeholder framing
-                — the forward-deployed shape without the jargon
-                (spec-broadening S9). */}
+            {/* The middle positioning in one line: the role is working
+                between stakeholders and engineers, and AI is a plus rather
+                than a requirement. */}
             <h2 id="contact-title" className={styles.headline}>
-              Building something with AI in it that has to actually work for
-              the people using it — and need someone who can run that
-              conversation and then build the result? Let&rsquo;s talk.
+              If you need someone between your stakeholders and your
+              engineers, on an AI product or not, I&rsquo;d be glad to talk.
             </h2>
             <p className={styles.availability}>{AVAILABILITY.full}</p>
             <p className={styles.place}>{SITE.location}</p>

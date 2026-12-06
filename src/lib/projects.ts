@@ -33,17 +33,23 @@ export const PROJECTS = {
       "project-compliance",
       "project-ingestion",
       "project-deployment",
+      "project-principles",
       "scale-ownership",
     ],
     problem:
-      "Bitcoin Treasury Solutions needed its operations — client records, research, content, compliance review and project management — run reliably by a very small team. The problem was not 'add a chatbot' but 'make routine operations dependable enough to trust', with a human at the edge of every automated decision.",
+      "Bitcoin Treasury Solutions is a two-person company with a real compliance obligation and more to follow than two people can hold: news, podcasts, market data, company filings and research papers, and content to write from all of it. The problem was not 'add a chatbot' but 'make routine operations dependable enough to trust', with a human at the edge of every automated decision.",
     architecture:
-      "Designed hub-and-spoke: a coordinator agent (Simon) routes requests to specialist agents — recorder, archivist, project manager, business analyst, content, research, relationship and compliance roles — all sharing one Supabase Postgres database behind a consistent audit trail. In practice the coordinator does far less than planned: most of the platform now runs as structured workflows, because for most jobs a workflow proved more reliable and easier to reason about than an agent deciding what to do next. A Mastra server runs the agents and workflows; a Next.js 15 app handles dashboards and human approvals. The platform monitors news and podcast sources, analyses and stores what is useful in the knowledge base, and runs curation workflows on top of it, including a daily news email. Input to Simon over Signal still works but is no longer the main way the system is used; taking in phone calls and meetings is on the roadmap, not built.",
+      "Designed hub-and-spoke: a coordinator agent (Simon) routes requests to specialist agents — recorder, archivist, project manager, business analyst, content, research, relationship and compliance roles — all sharing one Supabase Postgres database behind a consistent audit trail. In practice the coordinator does far less than planned: most of the platform now runs as structured workflows, because for most jobs a workflow proved more reliable and easier to reason about than an agent deciding what to do next. A Mastra server runs the agents and workflows; a Next.js 15 app handles dashboards and human approvals. The platform monitors news, podcasts, market data, company filings and research papers, judges what is useful, stores it in a searchable knowledge base, and runs the workflows built on top: a daily news email, a daily market report, newsletters, and social posts in each founder's voice. Input to Simon over Signal still works but is no longer the main way the system is used. A recorder workflow for phone calls and meetings is partly built but has never been used.",
     decisions: [
       {
         title: "Hub-and-spoke over a flat swarm — then workflows over agents",
         detail:
           "The system was designed around a single coordinator routing to specialists rather than a flat swarm. In practice most jobs moved to structured workflows, because a workflow proved more reliable and easier to reason about than an agent deciding what to do next.",
+      },
+      {
+        title: "Deterministic before LLM",
+        detail:
+          "Facts and structured rows are saved before any model narrates them, so a slow or wrong model costs a narration rather than a record. Agents appear only where a task is genuinely open-ended, such as reading events out of a filing; scores are composed in code rather than taken from the model, and numeric checks are code, because a validator that can hallucinate is not a validator. Compliance checks fail closed, and human approval sits at publication rather than at ingest.",
       },
       {
         title: "Hybrid retrieval, not a single vector lookup",
@@ -82,7 +88,7 @@ export const PROJECTS = {
       "Vitest (CI-gated) · LLM evals on demand",
     ],
     scale:
-      "A genuinely solo build: the coordinator, the specialist agents, the workflows, the ingestion pipelines and the web app were all architected and shipped by one person, across a Turborepo monorepo with CI-gated test suites. It was started in late 2025 and has been developed steadily since rather than in a single burst, and it runs every day, though most of its output is used inside the business. The repository is public, so the scope can be inspected rather than taken on trust.",
+      "A genuinely solo build: the coordinator, the specialist agents, the workflows, the ingestion pipelines and the web app were all architected and shipped by one person, across a Turborepo monorepo with CI-gated test suites. It was started in early 2026 and has been developed steadily since rather than in a single burst, and it runs every day, though most of its output is still used inside the business; a client app is in development but not public yet. The repository is public, so the scope can be inspected rather than taken on trust.",
   },
 } as const satisfies Record<string, ProjectRecord>;
 

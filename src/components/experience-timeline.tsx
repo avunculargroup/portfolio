@@ -17,7 +17,7 @@ const ROLES: Role[] = [
     company: "Bitcoin Treasury Solutions",
     current: true,
     blurb:
-      "We co-founded this one — Carolyn Crawford leads the commercial and training side, I own the technology end to end. I architected and built business-mono, a multi-agent operations platform in TypeScript on Mastra, Next.js 15 and Supabase with pgvector, and it runs the business daily.",
+      "We co-founded this one — Carolyn Crawford leads the commercial and training side, I own the technology end to end. I architected and built business-mono, a multi-agent operations platform in TypeScript on Mastra, Next.js 15 and Supabase with pgvector. It runs every day, mostly for internal work.",
   },
   {
     year: "2023 — 2026",
@@ -58,14 +58,14 @@ const ROLES: Role[] = [
     role: "Project Manager",
     company: "VTAC",
     blurb:
-      "Led the build and launch of FlexiDirect, a SaaS platform — pricing, roadmap, and the whole cross-functional mess of shipping something real. I also grew the project management office from one person (me) to six.",
+      "Led the build and launch of FlexiDirect, a SaaS platform — pricing, roadmap, and the whole cross-functional mess of shipping something real. I also grew the project management office from one person (me) to six, a mixed team of project managers, a business analyst, UX staff and a partnerships manager.",
   },
   {
     year: "2007 — 2015",
     role: "Project & operations roles",
     company: "La Trobe · Monash · Melbourne · Swinburne",
     blurb:
-      "Several years in project coordination and student admin. Not glamorous, but it's where I learned how organisations actually work.",
+      "Video production, then study, then university student administration at Swinburne, Melbourne and Monash, and a project role at La Trobe. Not glamorous, but it's where I learned how organisations actually work.",
   },
 ];
 

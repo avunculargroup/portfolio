@@ -276,7 +276,7 @@ export const draftPitch = tool({
       .string()
       .min(2)
       .max(120)
-      .describe("The role title, e.g. 'Senior AI Engineer'."),
+      .describe("The role title, e.g. 'Technical Product Lead'."),
     company: z
       .string()
       .max(120)

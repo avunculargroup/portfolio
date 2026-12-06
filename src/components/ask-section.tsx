@@ -132,12 +132,11 @@ export function AskSection({
     <section id="ask" className={`blk ${styles.section}`}>
       <div className="wrap">
         <p className="secEyebrow">Try it</p>
-        <h2 className="sectionTitle">Ask me anything — really.</h2>
+        <h2 className="sectionTitle">Ask me anything.</h2>
         <p className="lead">
-          This isn&rsquo;t a chatbot glued on top. It&rsquo;s the same kind of
-          multi-agent system I design and put in front of clients — answering
-          from what I&rsquo;ve actually written about my work, grounded,
-          cited, and honest when it doesn&rsquo;t know.
+          It&rsquo;s a small agent I built. It answers from what I&rsquo;ve
+          written about my work and shows where each answer came from. If
+          something isn&rsquo;t covered, it says so.
         </p>
 
         <div className={styles.grid}>

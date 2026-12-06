@@ -7,8 +7,8 @@ export function SiteFooter() {
     <footer className={styles.footer}>
       <div className="wrap">
         <p className={styles.note}>
-          <b>A quick note on how this works.</b> The Q&amp;A above is a real
-          multi-agent loop, not a script — a Vercel AI SDK{" "}
+          <b>A quick note on how this works.</b> The Q&amp;A above is a single
+          agent with three tools, not a script: a Vercel AI SDK{" "}
           <b>ToolLoopAgent</b> on <b>{CHAT_MODEL}</b> that reads only from a
           small, curated corpus ({CORPUS_SIZE} chunks, retrieved by cosine similarity
           over {EMBEDDING_MODEL} embeddings), cites what it finds, and tells

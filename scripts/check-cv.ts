@@ -50,6 +50,10 @@ const FORBIDDEN: { pattern: RegExp; why: string }[] = [
     why: "Chris hasn't held that title; describe what he did instead",
   },
   {
+    pattern: /technical product manager/i,
+    why: "not a title Chris has held; describe what he has done instead",
+  },
+  {
     pattern: /Nov 2014/,
     why: "VTAC started in December 2015",
   },

@@ -57,7 +57,7 @@ export function AskConsole({
   function submitPitch(event: React.FormEvent) {
     event.preventDefault();
     if (blocked) return;
-    onPitch(role.trim() || "AI Engineer", company.trim());
+    onPitch(role.trim() || "Technical Product Lead", company.trim());
   }
 
   return (
@@ -129,7 +129,7 @@ export function AskConsole({
               type="text"
               value={role}
               onChange={(event) => setRole(event.target.value)}
-              placeholder="Senior AI Engineer"
+              placeholder="Technical Product Lead"
               maxLength={120}
               autoComplete="off"
             />

@@ -90,8 +90,8 @@ export default function OpengraphImage() {
               letterSpacing: -1,
             }}
           >
-            I take LLM agents from&nbsp;
-            <span style={{ color: "#52693F" }}>demo to production</span>.
+            Project manager, then software engineer.&nbsp;
+            <span style={{ color: "#52693F" }}>Most useful in the middle.</span>
           </div>
 
           <div
@@ -104,8 +104,8 @@ export default function OpengraphImage() {
               maxWidth: 900,
             }}
           >
-            Two years embedded with Australian state government agencies. Six
-            years of product and delivery behind it.
+            Six years of project and product delivery, five as a software
+            engineer, building AI agents since early 2026.
           </div>
         </div>
 

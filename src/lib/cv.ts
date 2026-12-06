@@ -14,7 +14,7 @@
 import { AVAILABILITY, SITE, type CvAskId } from "@/lib/config";
 
 /** Shown on the page and stamped into the PDF. Bump it with every edit. */
-export const CV_UPDATED = "November 2026";
+export const CV_UPDATED = "December 2026";
 
 /** Public path of the generated PDF (written by scripts/generate-cv-pdf.ts). */
 export const CV_PDF_PATH = "/cv/chris-pollard-cv.pdf";
@@ -42,7 +42,7 @@ export interface CvFact {
 export const CV = {
   name: SITE.name,
   role: SITE.role,
-  thesis: "I work in the gap between the business and the engineers.",
+  thesis: "Project manager, then software engineer. Most useful in the middle.",
   location: SITE.location,
   email: SITE.email,
   availability: AVAILABILITY.full,
@@ -56,7 +56,7 @@ export const CV = {
   ],
 
   profile:
-    "I spent six years in project and product delivery, then five years as a software engineer, and since late 2025 I’ve been building AI agent systems for my own company. Because I’ve done both jobs, I can follow the roadmap and stakeholder conversation and what’s actually being built, and help both sides work towards the same thing. I keep a human in the loop on automated decisions, and I care that what ships is trusted and actually used.",
+    "I spent six years in project and product delivery, then five years as a software engineer, and since early 2026 I’ve been building AI agent systems for my own company. Because I’ve done both jobs, I can follow the roadmap and stakeholder conversation and what’s actually being built, and help both sides work towards the same thing. I keep a human in the loop on automated decisions, and I care that what ships is trusted and actually used.",
 
   build: {
     eyebrow: "Selected build",
@@ -64,7 +64,7 @@ export const CV = {
     href: "https://github.com/avunculargroup/business-mono",
     hrefLabel: "Public repo",
     summary:
-      "The operations platform behind Bitcoin Treasury Solutions, architected and shipped solo since late 2025. It monitors news and podcast sources, keeps what matters in a searchable knowledge base, and runs curation workflows on top, including a daily news email. It started as a coordinator agent routing to specialists; most jobs now run as structured workflows, because they proved more reliable.",
+      "The operations platform behind Bitcoin Treasury Solutions, architected and shipped solo since early 2026. It monitors news and podcast sources, keeps what matters in a searchable knowledge base, and runs curation workflows on top, including a daily news email. It started as a coordinator agent routing to specialists; most jobs now run as structured workflows, because they proved more reliable.",
     facts: [
       {
         label: "Hybrid retrieval",
@@ -160,7 +160,7 @@ export const CV = {
       points: [
         "Led the build of the FlexiDirect SaaS application portal, then owned it as product manager: client discovery, pricing model, roadmap and release, with developers, testers and UX designers. Ran user acceptance testing.",
         "Ran delivery as a translation layer: iterative for the Agile dev team, milestone-shaped for university clients with fixed admissions deadlines.",
-        "Built and led the project management office, growing it from one person to six (2018–2020) and setting its documentation, risk and change practice.",
+        "Built and led a mixed project management office (project managers, a business analyst, UX staff and a partnerships manager), growing it from one person to six (2018–2020) and setting its documentation, risk and change practice.",
         "Led proposals, scoping and statements of work, and oversaw tender responses, with senior executives in a consortium where clients were also owners.",
       ],
       ask: "vtac",
