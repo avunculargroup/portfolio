@@ -1,15 +1,11 @@
 import styles from "./case-study.module.css";
 
-const SPECIALISTS = [
-  "Recorder",
-  "Archivist",
-  "PM",
-  "BA",
-  "Content Creator",
-  "Researcher",
-  "RM",
-  "Marketer",
-  "Compliance",
+const SOURCES = [
+  "News",
+  "Podcasts",
+  "Market data",
+  "Filings",
+  "Papers",
 ] as const;
 
 const DECISIONS = [
@@ -26,7 +22,7 @@ const DECISIONS = [
   {
     kicker: "Safety",
     title: "Trust, earned in stages",
-    body: "Actions graduate from human-confirmed, to batch-approved, to autonomous — but never all the way for the things that matter. Emails, published content, anything touching a client's money stays in a human's hands.",
+    body: "Actions graduate from human-confirmed, to batch-approved, to autonomous — but never all the way for the things that matter. Emails, published content and CRM writes stay in a human's hands.",
   },
   {
     kicker: "Governance",
@@ -53,33 +49,30 @@ export function CaseStudy() {
             role hires for (spec-broadening S5). */}
         <p className="lead">
           The problem: a two-person company with a real compliance obligation,
-          and more operational surface than two people can hold. Client
-          conversations, research, content, CRM, scheduling — all of it either
-          done properly or done at all, never both.
+          and more to keep track of than two people can hold. News, podcasts,
+          market data, filings and research to follow, and content to write
+          from all of it.
         </p>
         <p className="lead">
-          So the design question wasn&rsquo;t &ldquo;what can agents
-          do.&rdquo; It was which decisions could safely leave a
-          human&rsquo;s hands, and which never could. That&rsquo;s why a
-          single coordinator holds every human conversation, why approvals
-          graduate from confirmed to autonomous only as reliability is proven,
-          and why regulated advice hits a compliance reviewer that has no
-          authority to approve anything.
+          So the design question was which steps needed a model at all, and
+          which decisions could safely leave a human&rsquo;s hands. Facts are
+          saved in code before any model narrates them, most jobs run as
+          structured workflows, anything that leaves the business waits for a
+          person to approve it, and advice-framed writing goes to a compliance
+          reviewer that can&rsquo;t approve anything itself.
         </p>
         <p className="lead">
-          Plainly: it&rsquo;s the software that runs a small business&rsquo;s
-          operations — client records, research, content, compliance review,
-          project management — as a set of LLM agents with a human at the edge
-          of every decision that matters. The business it runs happens to be a
+          Plainly: it&rsquo;s the software behind a small business&rsquo;s
+          research and content. It runs every day, mostly for internal work,
+          and a client app is in development. The business happens to be a
           bitcoin one; nothing about the system depends on that.
         </p>
         <p className="lead">
-          Picture a hub-and-spoke team: one coordinator agent, Simon, routes
-          work to a roster of specialists, all reading and writing to the same
-          database. Running it is less like maintaining code and more like
-          running a team — nine specialists, one point of accountability. I
-          designed the architecture, I explain the trade-offs to clients, and
-          I&rsquo;m the one who answers for every decision below.
+          It started as a hub-and-spoke design, with one coordinator agent,
+          Simon, routing work to specialists. In practice most of it now runs
+          as structured workflows, because for most jobs a workflow was more
+          reliable and easier to reason about. I designed and built it, and I
+          answer for the decisions below.
         </p>
         <p className={styles.repoLine}>
           The repository is public, so none of this has to be taken on trust.
@@ -96,29 +89,38 @@ export function CaseStudy() {
         <div
           className={styles.arch}
           role="img"
-          aria-label="Architecture: directors reach the system through Signal and web; Simon, the coordinator, is the only agent that talks to humans; Simon routes to nine specialist agents; all agents share one Supabase Postgres database with pgvector."
+          aria-label="Architecture: sources (news, podcasts, market data, filings and papers) feed scheduled workflows, which store everything in a knowledge base on Supabase Postgres with pgvector. Content workflows draw on the knowledge base, and anything that leaves the business waits for human approval before it goes out."
         >
-          <span className={styles.archTier}>Directors (Signal · Web)</span>
-          <span className={styles.archArrow} aria-hidden="true">
-            ↕
-          </span>
-          <span className={styles.archSimon}>Simon — coordinator</span>
-          <span className={styles.archArrow} aria-hidden="true">
-            ↕
-          </span>
-          <div className={styles.archSpecialists}>
-            {SPECIALISTS.map((role) => (
-              <span key={role} className={styles.archPill}>
-                {role}
+          <span className={styles.archTier}>Sources</span>
+          <div className={styles.archPills}>
+            {SOURCES.map((source) => (
+              <span key={source} className={styles.archPill}>
+                {source}
               </span>
             ))}
           </div>
           <span className={styles.archArrow} aria-hidden="true">
-            ↕
+            ↓
+          </span>
+          <span className={styles.archPill}>Scheduled workflows</span>
+          <span className={styles.archArrow} aria-hidden="true">
+            ↓
           </span>
           <span className={styles.archTier}>
-            Supabase — Postgres + pgvector (shared)
+            Knowledge base — Supabase Postgres + pgvector
           </span>
+          <span className={styles.archArrow} aria-hidden="true">
+            ↓
+          </span>
+          <span className={styles.archPill}>Content workflows</span>
+          <span className={styles.archArrow} aria-hidden="true">
+            ↓
+          </span>
+          <span className={styles.archGate}>Human approval</span>
+          <span className={styles.archArrow} aria-hidden="true">
+            ↓
+          </span>
+          <span className={styles.archTier}>Out of the business</span>
         </div>
 
         <div className={styles.cards}>

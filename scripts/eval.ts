@@ -131,8 +131,8 @@ const RETRIEVAL_FIXTURES: RetrievalFixture[] = [
   /* The signpost rows beneath the answer card ask the agent too. */
   {
     name: "signpost — routing",
-    question: "How does the coordinator route work to the specialist agents?",
-    expectAnyOf: ["project-coordination", "project-overview"],
+    question: "Why did business-mono move from a coordinator agent to workflows?",
+    expectAnyOf: ["project-coordination", "story-coordinator"],
   },
   {
     name: "signpost — retrieval",

@@ -27,7 +27,7 @@
   color: var(--muted);
 }
 
-.archSimon {
+.archGate {
   background: var(--signal);
   color: var(--paper);
   font-weight: 700;
@@ -36,7 +36,7 @@
   border-radius: 99px;
 }
 
-.archSpecialists {
+.archPills {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
