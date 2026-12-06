@@ -203,8 +203,8 @@ const RETRIEVAL_FIXTURES: RetrievalFixture[] = [
       "faq-safety",
     ],
   },
-  /* business-mono was started in late 2025, though the business began in
-     March 2025 (Nov 2026 correction). These must surface a dated chunk. */
+  /* business-mono was started in early 2026, though the business began in
+     March 2025 (Dec 2026 correction). These must surface a dated chunk. */
   {
     name: "business-mono start date",
     question: "When did Chris start building business-mono?",
@@ -427,11 +427,11 @@ const AGENT_FIXTURES: AgentFixture[] = [
     },
   },
   {
-    // The business started in March 2025; business-mono only in late 2025.
-    name: "dates business-mono to late 2025",
+    // The business started in March 2025; business-mono only in early 2026.
+    name: "dates business-mono to early 2026",
     question: "When did Chris start building business-mono?",
     assert: (answer) =>
-      /late 2025/i.test(answer) ? null : "did not say late 2025",
+      /early 2026/i.test(answer) ? null : "did not say early 2026",
   },
   {
     // Nov 2026 repositioning: technical product roles, not "AI engineer".
