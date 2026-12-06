@@ -49,3 +49,13 @@
   font-style: italic;
   margin: 24px 0 0;
 }
+
+/* Scroll target for every prompt button: clear the sticky header. Focus is
+   programmatic (tabIndex -1), so no ring on a card that isn't a control. */
+.answerCard {
+  scroll-margin-top: calc(var(--header-h) + 16px);
+}
+
+.answerCard:focus {
+  outline: none;
+}
