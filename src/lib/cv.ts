@@ -91,14 +91,14 @@ export const CV = {
      (see `printBreakBefore` below). */
   roles: [
     {
-      org: "Bitcoin Treasury Solutions",
-      title: "Co-founder & Principal Engineer",
+      org: "Avuncular Group Pty Ltd",
+      title: "Co-founder, Product and Technology",
       from: "Mar 2025 –",
       to: "now",
       place: "Melbourne",
       current: true,
       summary:
-        "Structured bitcoin training for professionals, SMEs and individuals. I set up Avuncular Group Pty Ltd, the company behind it, run its strategy and administration, and own the technology end to end. My co-founder, Carolyn Crawford, leads the commercial and training side. It’s pre-revenue, so each build decision is also a business trade-off.",
+        "A corporate education startup, the company behind Bitcoin Treasury Solutions (bitcoin training for professionals, SMEs and individuals). I set up the company, run its strategy and administration, and own product and technology. My co-founder, Carolyn Crawford, leads the commercial and training side. It’s pre-revenue, so each build decision is also a business trade-off.",
       ask: "bts",
     },
     {

@@ -54,6 +54,16 @@ const RETRIEVAL_FIXTURES: RetrievalFixture[] = [
     expectAnyOf: ["faq-career", "exp-bts"],
   },
   {
+    name: "current title",
+    question: "What is Chris's current job title?",
+    expectAnyOf: ["exp-bts", "faq-career"],
+  },
+  {
+    name: "avuncular group",
+    question: "What is Avuncular Group?",
+    expectAnyOf: ["exp-bts", "project-overview", "faq-availability"],
+  },
+  {
     name: "education",
     question: "What did he study at university?",
     expectAnyOf: ["edu", "exp-ga"],
@@ -462,6 +472,31 @@ const AGENT_FIXTURES: AgentFixture[] = [
     question: "When did Chris start building business-mono?",
     assert: (answer) =>
       /early 2026/i.test(answer) ? null : "did not say early 2026",
+  },
+  {
+    // Dec 2026: asked about his old title, the agent should give the current
+    // one and not carry "Software Engineer" over to Juvare.
+    name: "gives the current title when asked about another title",
+    question: "Is Chris a principal engineer?",
+    assert: (answer) => {
+      if (/software engineer at (Beyond Essential Systems and )?Juvare/i.test(answer)) {
+        return "called the Juvare role Software Engineer";
+      }
+      return /Co-founder, Product and Technology/i.test(answer)
+        ? null
+        : "did not give his current title";
+    },
+  },
+  {
+    // Dec 2026: his own companies are in scope, and BTS is education.
+    name: "answers about his own company, not as off-topic",
+    question: "Is Bitcoin Treasury Solutions a financial services company?",
+    assert: (answer) => {
+      if (/can['’]t (help|answer)/i.test(answer)) return "declined as off-topic";
+      return /education|training/i.test(answer)
+        ? null
+        : "did not describe it as education or training";
+    },
   },
   {
     // Nov 2026 repositioning: technical product roles, not "AI engineer".
