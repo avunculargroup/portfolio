@@ -54,6 +54,16 @@ const RETRIEVAL_FIXTURES: RetrievalFixture[] = [
     expectAnyOf: ["faq-career", "exp-bts"],
   },
   {
+    name: "current title",
+    question: "What is Chris's current job title?",
+    expectAnyOf: ["exp-bts", "faq-career"],
+  },
+  {
+    name: "avuncular group",
+    question: "What is Avuncular Group?",
+    expectAnyOf: ["exp-bts", "project-overview", "faq-availability"],
+  },
+  {
     name: "education",
     question: "What did he study at university?",
     expectAnyOf: ["edu", "exp-ga"],
