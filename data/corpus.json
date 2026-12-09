@@ -35,7 +35,8 @@
       "2 Dec 2026: Chris confirmed the VTAC PMO was a multidisciplinary team, not just project managers: project managers, a business analyst, UX staff and a partnerships manager reported directly to him, plus contractors. Updated exp-vtac-pmo, story-pmo-growth and faq-leadership, with tags. Run `npm run embed` before merging; the CV and LinkedIn should say the same.",
       "4 Dec 2026: from a code review of business-mono. Build start moved to early 2026 (the repo starts March 2026; earlier work was in other repos) in profile-summary, exp-bts, project-overview, scale-ownership and the three business-mono stories. project-overview and project-ingestion now cover the full range of routines (market data, filings, papers, report monitoring). The recorder (calls and meetings) is partly built and has never been used. Added project-principles, project-content-workflows and project-client-apps (Minute and the demo app, in development, not public). Inventory in claude/business-mono-workflows.md. Run `npm run embed` before merging.",
       "6 Dec 2026: added wow-deciding-what-to-build for the 'Deciding what to build' signpost row. It restates facts from exp-vtac, wow-stakeholders, project-principles, story-coordinator and wow-incremental; no new claims. Re-embedded.",
-      "7 Dec 2026: current role now shown under the company, Avuncular Group Pty Ltd (a corporate education startup, the company behind Bitcoin Treasury Solutions), with the title Co-founder, Product and Technology. It replaces 'Bitcoin Treasury Solutions — Co-founder & Principal Engineer'. Updated exp-bts, project-overview, faq-career and faq-availability. LinkedIn, src/lib/cv.ts and the experience timeline need the same change. Run `npm run embed` before merging."
+      "7 Dec 2026: current role now shown under the company, Avuncular Group Pty Ltd (a corporate education startup, the company behind Bitcoin Treasury Solutions), with the title Co-founder, Product and Technology. It replaces 'Bitcoin Treasury Solutions — Co-founder & Principal Engineer'. Updated exp-bts, project-overview, faq-career and faq-availability. LinkedIn, src/lib/cv.ts and the experience timeline need the same change. Run `npm run embed` before merging.",
+      "10 Dec 2026: added 'job title', 'current title' and 'title' tags to exp-bts and faq-career. Without them, 'What is Chris's current job title?' retrieved profile-summary, profile-positioning and wow-translation, not the role. Tags only; no text changed. Re-embedded."
     ],
     "categoryNotes": {
       "story": "Concrete, dated examples for behavioural questions ('tell me about a time'). Deliberately separated from experience so retrieval doesn't surface 2007 anecdotes when someone asks what Chris does now. Always keep the date in the text."
@@ -111,6 +112,9 @@
         "co-founder",
         "founder",
         "product and technology",
+        "job title",
+        "current title",
+        "title",
         "current",
         "corporate education",
         "bitcoin",
@@ -718,6 +722,9 @@
       "text": "Chris's career, most recent first. Now: Co-founder, Product and Technology at Avuncular Group Pty Ltd, the company behind Bitcoin Treasury Solutions (March 2025 to present, Melbourne), where he owns product and technology end to end. Before that: Juvare, Technical Implementation Analyst (December 2023 to May 2026); Beyond Essential Systems, Software Engineer (September 2021 to December 2023); General Assembly's Software Engineering Immersive (February to August 2021), where he retrained as an engineer; RMIT University, Project Manager for the pandemic response (March to December 2020); and VTAC, Project Manager (December 2015 to March 2020). Before that he held a project role at La Trobe (from March 2015), and from 2007 he worked in video production and university student administration. He was also volunteer secretary and tech lead for vBTC, a not-for-profit bitcoin community, from March 2024 to March 2025.",
       "tags": [
         "current role",
+        "job title",
+        "current title",
+        "title",
         "current employer",
         "where does he work",
         "employment history",
