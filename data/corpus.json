@@ -17,7 +17,7 @@
     "todo": [
       "VTAC start date confirmed as December 2015 (25 Nov 2026), matching LinkedIn. Corrected from November 2014 in exp-vtac, exp-vtac-presales, exp-earlier and faq-career (29 Nov 2026). src/lib/cv.ts and the experience timeline still say 2014 and need the same fix.",
       "Check the capability one-pager PDF for the same ANZ-to-Australian client correction applied here.",
-      "Juvare end date (May 2026) and the co-founder / principal engineer title need to match on LinkedIn and the portfolio site.",
+      "Juvare end date (May 2026) and the Avuncular Group title (Co-founder, Product and Technology) need to match on LinkedIn and the portfolio site.",
       "Confirm the exact RMIT job title on the employment record — corpus and LinkedIn both say Project Manager.",
       "Nov 2026: PRINCE2 Practitioner added to edu, exp-vtac-pmo and story-pmo-growth, marked as lapsed (earned 2016, no longer current). Run `npm run embed` before merging; LinkedIn and the CV should show it as lapsed too.",
       "Nov 2026: added faq-cv (the /cv page and PDF). Run `npm run embed` before merging.",
@@ -34,7 +34,8 @@
       "30 Nov 2026: new positioning line 'Project manager, then software engineer. Most useful in the middle.' replaces 'I take LLM agents from demo to production' on the hero, OG image, site description and CV thesis. profile-summary no longer opens with 'technical product manager'. Run `npm run embed` before merging.",
       "2 Dec 2026: Chris confirmed the VTAC PMO was a multidisciplinary team, not just project managers: project managers, a business analyst, UX staff and a partnerships manager reported directly to him, plus contractors. Updated exp-vtac-pmo, story-pmo-growth and faq-leadership, with tags. Run `npm run embed` before merging; the CV and LinkedIn should say the same.",
       "4 Dec 2026: from a code review of business-mono. Build start moved to early 2026 (the repo starts March 2026; earlier work was in other repos) in profile-summary, exp-bts, project-overview, scale-ownership and the three business-mono stories. project-overview and project-ingestion now cover the full range of routines (market data, filings, papers, report monitoring). The recorder (calls and meetings) is partly built and has never been used. Added project-principles, project-content-workflows and project-client-apps (Minute and the demo app, in development, not public). Inventory in claude/business-mono-workflows.md. Run `npm run embed` before merging.",
-      "Dec 2026: added wow-deciding-what-to-build for the 'Deciding what to build' signpost row. It restates facts from exp-vtac, wow-stakeholders, project-principles, story-coordinator and wow-incremental; no new claims. Re-embedded."
+      "6 Dec 2026: added wow-deciding-what-to-build for the 'Deciding what to build' signpost row. It restates facts from exp-vtac, wow-stakeholders, project-principles, story-coordinator and wow-incremental; no new claims. Re-embedded.",
+      "7 Dec 2026: current role now shown under the company, Avuncular Group Pty Ltd (a corporate education startup, the company behind Bitcoin Treasury Solutions), with the title Co-founder, Product and Technology. It replaces 'Bitcoin Treasury Solutions — Co-founder & Principal Engineer'. Updated exp-bts, project-overview, faq-career and faq-availability. LinkedIn, src/lib/cv.ts and the experience timeline need the same change. Run `npm run embed` before merging."
     ],
     "categoryNotes": {
       "story": "Concrete, dated examples for behavioural questions ('tell me about a time'). Deliberately separated from experience so retrieval doesn't surface 2007 anecdotes when someone asks what Chris does now. Always keep the date in the text."
@@ -100,21 +101,22 @@
     },
     {
       "id": "exp-bts",
-      "title": "Bitcoin Treasury Solutions — Co-founder & Principal Engineer",
+      "title": "Avuncular Group Pty Ltd (Bitcoin Treasury Solutions) — Co-founder, Product and Technology",
       "category": "experience",
       "url": "https://www.linkedin.com/in/chris-pollard-au",
-      "text": "Bitcoin Treasury Solutions — Co-founder and Principal Engineer (March 2025 to present, Melbourne). The company delivers structured bitcoin training for professionals, SMEs and individuals. Chris set up Avuncular Group Pty Ltd, the company behind it, runs its strategy and administration, and brought Carolyn Crawford on as co-founder; she leads the commercial and training side. Chris owns the technology end to end, including business-mono, the agent platform behind the business. He began building it in early 2026. The business is pre-revenue, so he is used to thinking through business problems and the trade-offs in what to build.",
+      "text": "Avuncular Group Pty Ltd — Co-founder, Product and Technology (March 2025 to present, Melbourne). Avuncular Group is a corporate education startup, the company behind Bitcoin Treasury Solutions, which delivers structured bitcoin training for professionals, SMEs and individuals. Chris set up the company, runs its strategy and administration, and brought Carolyn Crawford on as co-founder; she leads the commercial and training side. Chris owns product and technology end to end, including business-mono, the agent platform behind the business. He began building it in early 2026. The business is pre-revenue, so he is used to thinking through business problems and the trade-offs in what to build.",
       "tags": [
+        "avuncular group",
         "bitcoin treasury solutions",
         "co-founder",
         "founder",
-        "principal engineer",
+        "product and technology",
         "current",
+        "corporate education",
         "bitcoin",
         "business-mono",
         "experience",
         "employer",
-        "avuncular group",
         "company",
         "strategy",
         "commercial",
@@ -339,7 +341,7 @@
       "title": "business-mono — overview",
       "category": "project",
       "url": "https://github.com/avunculargroup/business-mono",
-      "text": "business-mono is a production operations platform Chris built single-handedly as the system behind Bitcoin Treasury Solutions, where he is co-founder and principal engineer. He began building it in early 2026, after earlier work in other repositories. It monitors news, podcasts, market data, company filings and research papers, judges what is useful, stores it in a searchable knowledge base, and runs the workflows built on top: a daily news email, a daily market report, newsletters, and social posts in each founder's voice. A Mastra server runs the agents and workflows, all sharing one Supabase database; a Next.js 15 app handles dashboards and human approvals. It began as a hub-and-spoke design around a coordinator agent (Simon), but most of it now runs as structured workflows.",
+      "text": "business-mono is a production operations platform Chris built single-handedly as the system behind Bitcoin Treasury Solutions, the business run by Avuncular Group Pty Ltd, where he is the co-founder responsible for product and technology. He began building it in early 2026, after earlier work in other repositories. It monitors news, podcasts, market data, company filings and research papers, judges what is useful, stores it in a searchable knowledge base, and runs the workflows built on top: a daily news email, a daily market report, newsletters, and social posts in each founder's voice. A Mastra server runs the agents and workflows, all sharing one Supabase database; a Next.js 15 app handles dashboards and human approvals. It began as a hub-and-spoke design around a coordinator agent (Simon), but most of it now runs as structured workflows.",
       "tags": [
         "business-mono",
         "project",
@@ -348,6 +350,7 @@
         "overview",
         "multi-agent",
         "bitcoin treasury solutions",
+        "avuncular group",
         "news curation",
         "podcasts",
         "workflows",
@@ -712,7 +715,7 @@
       "title": "Where has Chris worked, and where does he work now?",
       "category": "faq",
       "url": "https://www.linkedin.com/in/chris-pollard-au",
-      "text": "Chris's career, most recent first. Now: co-founder and Principal Engineer at Bitcoin Treasury Solutions (March 2025 to present, Melbourne), where he owns the technology end to end. Before that: Juvare, Technical Implementation Analyst (December 2023 to May 2026); Beyond Essential Systems, Software Engineer (September 2021 to December 2023); General Assembly's Software Engineering Immersive (February to August 2021), where he retrained as an engineer; RMIT University, Project Manager for the pandemic response (March to December 2020); and VTAC, Project Manager (December 2015 to March 2020). Before that he held a project role at La Trobe (from March 2015), and from 2007 he worked in video production and university student administration. He was also volunteer secretary and tech lead for vBTC, a not-for-profit bitcoin community, from March 2024 to March 2025.",
+      "text": "Chris's career, most recent first. Now: Co-founder, Product and Technology at Avuncular Group Pty Ltd, the company behind Bitcoin Treasury Solutions (March 2025 to present, Melbourne), where he owns product and technology end to end. Before that: Juvare, Technical Implementation Analyst (December 2023 to May 2026); Beyond Essential Systems, Software Engineer (September 2021 to December 2023); General Assembly's Software Engineering Immersive (February to August 2021), where he retrained as an engineer; RMIT University, Project Manager for the pandemic response (March to December 2020); and VTAC, Project Manager (December 2015 to March 2020). Before that he held a project role at La Trobe (from March 2015), and from 2007 he worked in video production and university student administration. He was also volunteer secretary and tech lead for vBTC, a not-for-profit bitcoin community, from March 2024 to March 2025.",
       "tags": [
         "current role",
         "current employer",
@@ -720,6 +723,7 @@
         "employment history",
         "career history",
         "employer",
+        "avuncular group",
         "faq",
         "experience"
       ]
@@ -772,7 +776,7 @@
       "title": "Is he available?",
       "category": "faq",
       "url": "https://www.linkedin.com/in/chris-pollard-au",
-      "text": "Chris is available from mid-January 2027, for contract or permanent work, full-time or part-time. He is looking for technical product roles: technical product manager, product owner or product lead. Products with AI in them are a plus but not a requirement. His Juvare role ended in May 2026, and he co-founded Bitcoin Treasury Solutions with Carolyn Crawford in 2025.",
+      "text": "Chris is available from mid-January 2027, for contract or permanent work, full-time or part-time. He is looking for technical product roles: technical product manager, product owner or product lead. Products with AI in them are a plus but not a requirement. His Juvare role ended in May 2026, and he co-founded Avuncular Group, the company behind Bitcoin Treasury Solutions, with Carolyn Crawford in 2025.",
       "tags": [
         "availability",
         "start date",
