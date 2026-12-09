@@ -13,11 +13,11 @@ interface Role {
 const ROLES: Role[] = [
   {
     year: "2025 — now",
-    role: "Co-founder & Principal Engineer",
-    company: "Bitcoin Treasury Solutions",
+    role: "Co-founder, Product and Technology",
+    company: "Avuncular Group Pty Ltd",
     current: true,
     blurb:
-      "We co-founded this one — Carolyn Crawford leads the commercial and training side, I own the technology end to end. I architected and built business-mono, a multi-agent operations platform in TypeScript on Mastra, Next.js 15 and Supabase with pgvector. It runs every day, mostly for internal work.",
+      "A corporate education startup, the company behind Bitcoin Treasury Solutions. Carolyn Crawford leads the commercial and training side, and I own product and technology. I designed and built business-mono, the AI agent and workflow platform behind it, in TypeScript on Mastra, Next.js 15 and Supabase with pgvector. It runs every day, mostly for internal work.",
   },
   {
     year: "2023 — 2026",
