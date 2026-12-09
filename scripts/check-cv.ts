@@ -39,7 +39,11 @@ const FORBIDDEN: { pattern: RegExp; why: string }[] = [
   },
   {
     pattern: /\bDirector\b/,
-    why: "BTS title is Co-founder & Principal Engineer",
+    why: "Chris's title is Co-founder, Product and Technology at Avuncular Group Pty Ltd",
+  },
+  {
+    pattern: /Principal Engineer/i,
+    why: "title changed on 7 Dec 2026 to Co-founder, Product and Technology at Avuncular Group Pty Ltd",
   },
   {
     pattern: /\bevals?\b[^.;]*\bgated?\b/i,
