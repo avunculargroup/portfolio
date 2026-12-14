@@ -78,6 +78,35 @@ const AFTER_DEMO: readonly Section[] = [
   },
 ];
 
+/* Each uses a control that exists in the live demo. Check the Rota app
+   before renaming any button here. */
+const STORIES = [
+  {
+    title: "Fill a sick call (manager).",
+    body: "Press Play sick call. Watch a 6 am shift open on the board, go out to the people who can take it, and move to Filled.",
+  },
+  {
+    title: "See why an offer fits (worker).",
+    body: "On Priya's phone, read the reason line on each offer. Then open \u201cNot shown to you\u201d to see which shifts were hidden, and why.",
+  },
+  {
+    title: "Accept, then change your mind (worker).",
+    body: "Tap Accept on an offer, then Undo before the 10 seconds run out.",
+  },
+  {
+    title: "Decline with a reason (worker).",
+    body: "Decline a shift and pick \u201cAlready busy\u201d. The app offers to mark that time unavailable, and the manager's card groups the reason with the others.",
+  },
+  {
+    title: "Lose the race (worker).",
+    body: "Press Step twice, then Someone else accepts. Priya sees \u201cJust filled\u201d and similar shifts, not an error.",
+  },
+  {
+    title: "Rescue an at-risk shift (manager).",
+    body: "On the at-risk card, open \u201cWhy weren't others offered?\u201d, then press Offer to marketplace. Switch the phone to Noor A. to see the offer arrive.",
+  },
+] as const;
+
 const DOCUMENTS = [
   {
     label: "PRD (PDF, 6 pages)",
@@ -155,6 +184,23 @@ export default function RotaPage() {
           </section>
 
           <div className={styles.column}>
+            <section className={styles.section} aria-labelledby="stories-title">
+              <h2 id="stories-title" className={styles.sectionHeading}>
+                Stories to try
+              </h2>
+              <p className={styles.body}>
+                Each one takes a minute or so. Press Reset to start again at
+                any point.
+              </p>
+              <ol className={styles.stories}>
+                {STORIES.map((story) => (
+                  <li key={story.title} className={styles.story}>
+                    <strong>{story.title}</strong> {story.body}
+                  </li>
+                ))}
+              </ol>
+            </section>
+
             <section className={styles.section} aria-labelledby="docs-title">
               <h2 id="docs-title" className={styles.sectionHeading}>
                 Documents
