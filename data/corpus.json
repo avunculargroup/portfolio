@@ -37,7 +37,8 @@
       "6 Dec 2026: added wow-deciding-what-to-build for the 'Deciding what to build' signpost row. It restates facts from exp-vtac, wow-stakeholders, project-principles, story-coordinator and wow-incremental; no new claims. Re-embedded.",
       "7 Dec 2026: current role now shown under the company, Avuncular Group Pty Ltd (a corporate education startup, the company behind Bitcoin Treasury Solutions), with the title Co-founder, Product and Technology. It replaces 'Bitcoin Treasury Solutions — Co-founder & Principal Engineer'. Updated exp-bts, project-overview, faq-career and faq-availability. LinkedIn, src/lib/cv.ts and the experience timeline need the same change. Run `npm run embed` before merging.",
       "10 Dec 2026: added 'job title', 'current title' and 'title' tags to exp-bts and faq-career. Without them, 'What is Chris's current job title?' retrieved profile-summary, profile-positioning and wow-translation, not the role. Tags only; no text changed. Re-embedded.",
-      "14 Dec 2026: added project-flexidirect and story-flexidirect-hard-part from the approved FlexiDirect case study draft (page at /flexidirect). Revenue is 'six-figure' only: VTAC hasn't agreed to publish the exact figure, so it must not enter the corpus. Run `npm run embed` before merging."
+      "14 Dec 2026: added project-flexidirect and story-flexidirect-hard-part from the approved FlexiDirect case study draft (page at /flexidirect). Revenue is 'six-figure' only: VTAC hasn't agreed to publish the exact figure, so it must not enter the corpus. Run `npm run embed` before merging.",
+      "14 Dec 2026: added project-rota from the approved Rota case study copy (page at /rota). It's a concept prototype on sample data, not user tested; don't name any real company in it. Run `npm run embed` before merging."
     ],
     "categoryNotes": {
       "story": "Concrete, dated examples for behavioural questions ('tell me about a time'). Deliberately separated from experience so retrieval doesn't surface 2007 anecdotes when someone asks what Chris does now. Always keep the date in the text."
@@ -263,6 +264,31 @@
         "trust",
         "conflict",
         "cross-team"
+      ]
+    },
+    {
+      "id": "project-rota",
+      "title": "Rota — open shifts prototype",
+      "category": "project",
+      "url": "https://chrispollard.com.au/rota",
+      "text": "Rota is a concept prototype Chris built in December 2026 for filling open shifts in rostered workplaces such as aged care. It shows a worker's phone and a roster manager's board side by side: each worker sees only the shifts they can take, with one plain-language reason on each offer, and the manager's board puts at-risk shifts first, groups decline reasons and can widen a shift to the marketplace in one step. Six deterministic rules in code decide eligibility (availability, no overlapping shift, a current qualification, site approval, weekly hours and minimum break, and not having declined already); no AI decides who is eligible. Chris wrote the PRD and implementation spec, then built it with Claude Code one ticket at a time, checking each step against the spec and tests. It runs on invented sample data (3 sites, 12 workers, 20 shifts) and has not been tested with workers or managers. The live demo is at rota.chrispollard.com.au.",
+      "tags": [
+        "rota",
+        "prototype",
+        "open shifts",
+        "rostering",
+        "workforce management",
+        "aged care",
+        "shift filling",
+        "prd",
+        "product spec",
+        "deterministic rules",
+        "eligibility",
+        "claude code",
+        "demo",
+        "recent work",
+        "case study",
+        "frontline workers"
       ]
     },
     {

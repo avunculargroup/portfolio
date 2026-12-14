@@ -10,10 +10,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/case-studies" },
 };
 
-/*
- * One card per case study. The Rota prototype joins this list once its copy
- * is approved (PR 2 in the case studies spec).
- */
+/* One card per case study. */
 const CASE_STUDIES = [
   {
     kicker: "Product ownership",
@@ -29,6 +26,13 @@ const CASE_STUDIES = [
     href: "/#work",
     linkLabel: "See it on the home page",
   },
+  {
+    kicker: "Prototype",
+    title: "Rota: open shifts",
+    body: "A working prototype that shows each worker only the shifts they can take, and why.",
+    href: "/rota",
+    linkLabel: "Read the case study",
+  },
 ] as const;
 
 export default function CaseStudiesPage() {
@@ -40,8 +44,8 @@ export default function CaseStudiesPage() {
           <p className="secEyebrow">Case studies</p>
           <h1 className={styles.title}>What I&rsquo;ve built and led</h1>
           <p className="lead">
-            A product I owned and a system I built, and the decisions
-            behind them.
+            A product I owned, a system I built and a recent prototype, with
+            the decisions behind them.
           </p>
 
           <ul className={styles.cards}>
