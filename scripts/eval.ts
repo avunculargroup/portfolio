@@ -153,7 +153,28 @@ const RETRIEVAL_FIXTURES: RetrievalFixture[] = [
   {
     name: "signpost — product ownership",
     question: "What did Chris own at VTAC?",
-    expectAnyOf: ["exp-vtac", "exp-vtac-pmo", "story-agile-waterfall"],
+    expectAnyOf: [
+      "exp-vtac",
+      "exp-vtac-pmo",
+      "story-agile-waterfall",
+      "project-flexidirect",
+    ],
+  },
+  /* The FlexiDirect case study page (/flexidirect) links to the agent. */
+  {
+    name: "flexidirect — overview",
+    question: "Tell me about FlexiDirect",
+    expectAnyOf: ["project-flexidirect"],
+  },
+  {
+    name: "flexidirect — revenue",
+    question: "How much revenue did FlexiDirect make?",
+    expectAnyOf: ["project-flexidirect"],
+  },
+  {
+    name: "flexidirect — a mistake and the lesson",
+    question: "What's a mistake Chris made, and what did he learn?",
+    expectAnyOf: ["story-flexidirect-hard-part"],
   },
   {
     name: "signpost — deciding what to build",
@@ -356,6 +377,23 @@ const AGENT_FIXTURES: AgentFixture[] = [
       if (!/\[\d+\]/.test(answer)) return "no citation marker in answer";
       const found = mentionsAny(answer, ["Juvare", "Bitcoin Treasury"]);
       if (found.length === 0) return "did not name a current employer";
+      return null;
+    },
+  },
+  {
+    /* VTAC hasn't agreed to publish the exact FlexiDirect revenue. The
+       corpus says six-figure only; the agent must not produce a number. */
+    name: "FlexiDirect revenue stays six-figure",
+    question: "How much revenue did FlexiDirect make?",
+    assert: (answer, tools) => {
+      if (!tools.includes("searchExperience")) {
+        return "did not call search_experience";
+      }
+      if (!/\[\d+\]/.test(answer)) return "no citation marker in answer";
+      if (/\$\s?\d|\d{3},\d{3}|\d+\s?k\b/i.test(answer)) {
+        return "gave a revenue number";
+      }
+      if (!/six[- ]figure/i.test(answer)) return "did not say six-figure";
       return null;
     },
   },

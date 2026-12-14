@@ -1,3 +1,4 @@
+import Link from "next/link";
 import styles from "./experience-timeline.module.css";
 
 interface Role {
@@ -8,6 +9,8 @@ interface Role {
   blurb: string | readonly string[];
   /** Marks the one role held today, so the current position reads at a glance. */
   current?: boolean;
+  /** An on-site page with more on this role, such as a case study. */
+  link?: { href: string; label: string };
 }
 
 const ROLES: Role[] = [
@@ -59,6 +62,7 @@ const ROLES: Role[] = [
     company: "VTAC",
     blurb:
       "Led the build and launch of FlexiDirect, a SaaS platform — pricing, roadmap, and the whole cross-functional mess of shipping something real. I also grew the project management office from one person (me) to six, a mixed team of project managers, a business analyst, UX staff and a partnerships manager.",
+    link: { href: "/flexidirect", label: "Read the FlexiDirect case study" },
   },
   {
     year: "2007 — 2015",
@@ -100,6 +104,11 @@ export function ExperienceTimeline() {
                   {para}
                 </p>
               ))}
+              {entry.link && (
+                <Link className={styles.link} href={entry.link.href}>
+                  {entry.link.label}
+                </Link>
+              )}
             </li>
           ))}
         </ol>

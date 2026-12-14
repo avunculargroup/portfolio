@@ -9,7 +9,7 @@ import styles from "./site-header.module.css";
    home page "/#ask" is still an in-page jump, not a navigation. */
 const NAV_LINKS = [
   { href: "/#ask", label: "Ask" },
-  { href: "/#work", label: "Work" },
+  { href: "/case-studies", label: "Case studies" },
   { href: "/#experience", label: "Experience" },
   { href: "/cv", label: "CV" },
 ] as const;
