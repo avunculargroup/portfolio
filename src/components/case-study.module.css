@@ -134,3 +134,14 @@
   padding-top: 20px;
   border-top: 1px solid var(--line);
 }
+
+/* Own line under the coda, with a 44px tap target. */
+.moreLink {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-top: 16px;
+  color: var(--signal-dk);
+  font-size: 15px;
+  font-weight: 600;
+}

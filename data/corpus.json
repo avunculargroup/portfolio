@@ -36,7 +36,8 @@
       "4 Dec 2026: from a code review of business-mono. Build start moved to early 2026 (the repo starts March 2026; earlier work was in other repos) in profile-summary, exp-bts, project-overview, scale-ownership and the three business-mono stories. project-overview and project-ingestion now cover the full range of routines (market data, filings, papers, report monitoring). The recorder (calls and meetings) is partly built and has never been used. Added project-principles, project-content-workflows and project-client-apps (Minute and the demo app, in development, not public). Inventory in claude/business-mono-workflows.md. Run `npm run embed` before merging.",
       "6 Dec 2026: added wow-deciding-what-to-build for the 'Deciding what to build' signpost row. It restates facts from exp-vtac, wow-stakeholders, project-principles, story-coordinator and wow-incremental; no new claims. Re-embedded.",
       "7 Dec 2026: current role now shown under the company, Avuncular Group Pty Ltd (a corporate education startup, the company behind Bitcoin Treasury Solutions), with the title Co-founder, Product and Technology. It replaces 'Bitcoin Treasury Solutions — Co-founder & Principal Engineer'. Updated exp-bts, project-overview, faq-career and faq-availability. LinkedIn, src/lib/cv.ts and the experience timeline need the same change. Run `npm run embed` before merging.",
-      "10 Dec 2026: added 'job title', 'current title' and 'title' tags to exp-bts and faq-career. Without them, 'What is Chris's current job title?' retrieved profile-summary, profile-positioning and wow-translation, not the role. Tags only; no text changed. Re-embedded."
+      "10 Dec 2026: added 'job title', 'current title' and 'title' tags to exp-bts and faq-career. Without them, 'What is Chris's current job title?' retrieved profile-summary, profile-positioning and wow-translation, not the role. Tags only; no text changed. Re-embedded.",
+      "14 Dec 2026: added project-flexidirect and story-flexidirect-hard-part from the approved FlexiDirect case study draft (page at /flexidirect). Revenue is 'six-figure' only: VTAC hasn't agreed to publish the exact figure, so it must not enter the corpus. Run `npm run embed` before merging."
     ],
     "categoryNotes": {
       "story": "Concrete, dated examples for behavioural questions ('tell me about a time'). Deliberately separated from experience so retrieval doesn't surface 2007 anecdotes when someone asks what Chris does now. Always keep the date in the text."
@@ -217,6 +218,51 @@
         "led the build",
         "uat",
         "user acceptance testing"
+      ]
+    },
+    {
+      "id": "project-flexidirect",
+      "title": "FlexiDirect case study (VTAC) — problem, role and outcome",
+      "category": "project",
+      "url": "https://chrispollard.com.au/flexidirect",
+      "text": "FlexiDirect was VTAC's direct application product for Victorian universities. VTAC's main round mostly served students finishing high school; every other kind of application went straight to each university through its own system, mostly CRM or marketing tools not built for admissions work such as course preferences or a student's academic record. Chris joined VTAC from a project role at La Trobe with the brief to get it built. He led the build with developers, testers and UX designers and ran user acceptance testing himself, then owned it as product manager, from discovery with providers and the pricing model to the roadmap and each release. By the time he left in March 2020, four institutions were using it, including the University of Melbourne, and it had gone from no revenue at launch in 2016 to a six-figure annual revenue line by 2019, his last full year there. The exact revenue figure is not public, and no application numbers are available.",
+      "tags": [
+        "flexidirect",
+        "vtac",
+        "case study",
+        "product ownership",
+        "product manager",
+        "revenue",
+        "outcome",
+        "results",
+        "university of melbourne",
+        "direct applications",
+        "admissions",
+        "pricing",
+        "what did he ship",
+        "impact"
+      ]
+    },
+    {
+      "id": "story-flexidirect-hard-part",
+      "title": "FlexiDirect — the hard part, a mistake, and what he'd do differently",
+      "category": "story",
+      "url": "https://chrispollard.com.au/flexidirect",
+      "text": "The hard part of FlexiDirect was building it inside two existing VTAC systems that barely talked to each other: one handled admissions, the other published course information for the main round on a yearly cycle, and the teams behind them were just as separate. FlexiDirect wasn't VTAC's core income, so the publishing team had little reason to change how they worked for it; Chris won them over with persistence, explaining what the product was for and showing how some of the work would improve the existing system too. He also made mistakes: moving quickly, the team a few times shipped small interface changes without telling everyone affected, and people were rightly upset, so each time he sat down and talked it through. What he would do differently is agree from the start how changes get communicated, so speed doesn't come at the cost of trust.",
+      "tags": [
+        "flexidirect",
+        "vtac",
+        "case study",
+        "mistake",
+        "failure",
+        "what would you do differently",
+        "lessons learned",
+        "stakeholders",
+        "persistence",
+        "change communication",
+        "trust",
+        "conflict",
+        "cross-team"
       ]
     },
     {

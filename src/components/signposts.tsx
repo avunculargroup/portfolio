@@ -25,6 +25,10 @@ const SIGNPOSTS = [
     where:
       "Led the FlexiDirect build at VTAC, then owned it from discovery and pricing to release.",
     query: "What did Chris own at VTAC?",
+    link: {
+      href: "/flexidirect",
+      label: "FlexiDirect case study",
+    },
   },
   {
     topic: "Deciding what to build",
@@ -100,14 +104,22 @@ export function Signposts({
                     </button>
                   )}
                   {"link" in signpost && signpost.link ? (
-                    <a
-                      className={styles.link}
-                      href={signpost.link.href}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
-                      {signpost.link.label} ↗
-                    </a>
+                    /* Off-site links open in a new tab and say so with ↗;
+                       on-site pages open in place. */
+                    signpost.link.href.startsWith("/") ? (
+                      <a className={styles.link} href={signpost.link.href}>
+                        {signpost.link.label}
+                      </a>
+                    ) : (
+                      <a
+                        className={styles.link}
+                        href={signpost.link.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        {signpost.link.label} ↗
+                      </a>
+                    )
                   ) : null}
                 </div>
               </div>

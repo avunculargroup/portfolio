@@ -1,3 +1,4 @@
+import Link from "next/link";
 import styles from "./case-study.module.css";
 
 const SOURCES = [
@@ -145,6 +146,10 @@ export function CaseStudy() {
           how adoption survives contact with the people who have to live with
           it.
         </p>
+
+        <Link className={styles.moreLink} href="/case-studies">
+          More case studies, including FlexiDirect at VTAC
+        </Link>
       </div>
     </section>
   );
