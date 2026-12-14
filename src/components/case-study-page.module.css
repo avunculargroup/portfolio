@@ -150,3 +150,71 @@
   font-size: 15px;
   font-weight: 600;
 }
+
+/* Rota demo block: wider than the reading column so the screenshot is legible. */
+.demo {
+  margin: 8px 0 44px;
+}
+
+.shot {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+}
+
+.demoLink {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-top: 16px;
+  padding: 12px 22px;
+  border-radius: var(--radius);
+  background: var(--signal);
+  color: var(--paper);
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.demoLink:hover {
+  background: var(--signal-dk);
+}
+
+.note {
+  font-size: 14px;
+  color: var(--muted);
+  margin: 10px 0 0;
+}
+
+.docs {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 12px;
+}
+
+.doc {
+  background: var(--paper-2);
+  border-radius: 12px;
+  padding: 8px 20px 16px;
+}
+
+.docLink {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--signal-dk);
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.docDesc {
+  font-size: 15px;
+  color: var(--muted);
+  line-height: 1.5;
+  margin: 0;
+}

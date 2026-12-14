@@ -15,7 +15,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       priority: 0.8,
     },
-    ...["/case-studies", "/flexidirect"].map((path) => ({
+    ...["/case-studies", "/flexidirect", "/rota"].map((path) => ({
       url: `${SITE.url}${path}`,
       lastModified: new Date(),
       changeFrequency: "monthly" as const,

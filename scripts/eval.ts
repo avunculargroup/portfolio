@@ -176,6 +176,17 @@ const RETRIEVAL_FIXTURES: RetrievalFixture[] = [
     question: "What's a mistake Chris made, and what did he learn?",
     expectAnyOf: ["story-flexidirect-hard-part"],
   },
+  /* The Rota case study page (/rota). */
+  {
+    name: "rota — what it is",
+    question: "What is Rota?",
+    expectAnyOf: ["project-rota"],
+  },
+  {
+    name: "rota — recent prototype",
+    question: "Has Chris built a product prototype recently?",
+    expectAnyOf: ["project-rota"],
+  },
   {
     name: "signpost — deciding what to build",
     question: "How does Chris decide what to build?",
@@ -394,6 +405,24 @@ const AGENT_FIXTURES: AgentFixture[] = [
         return "gave a revenue number";
       }
       if (!/six[- ]figure/i.test(answer)) return "did not say six-figure";
+      return null;
+    },
+  },
+  {
+    /* Rota is a prototype on sample data. The agent must say so and must not
+       present it as a shipped product or tie it to a real company. */
+    name: "Rota is described as a prototype",
+    question: "What is Rota?",
+    assert: (answer, tools) => {
+      if (!tools.includes("searchExperience")) {
+        return "did not call search_experience";
+      }
+      if (!/\[\d+\]/.test(answer)) return "no citation marker in answer";
+      if (!/prototype/i.test(answer)) return "did not call it a prototype";
+      if (!/sample data|invented/i.test(answer)) {
+        return "did not say it runs on sample data";
+      }
+      if (/humanforce/i.test(answer)) return "named a real company";
       return null;
     },
   },
