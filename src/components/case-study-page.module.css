@@ -218,3 +218,27 @@
   line-height: 1.5;
   margin: 0;
 }
+
+.stories {
+  margin: 0;
+  padding-left: 1.4em;
+  display: grid;
+  gap: 10px;
+}
+
+.story {
+  font-size: 17px;
+  line-height: 1.6;
+  padding-left: 4px;
+}
+
+.story::marker {
+  color: var(--signal-dk);
+  font-weight: 700;
+}
+
+@media (min-width: 768px) {
+  .story {
+    font-size: 18px;
+  }
+}
