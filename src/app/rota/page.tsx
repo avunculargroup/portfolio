@@ -44,7 +44,7 @@ const BEFORE_DEMO: readonly Section[] = [
     paragraphs: [
       "A working prototype that shows a worker's phone and a roster manager's board side by side. Each worker sees only the shifts they can take, and each offer has one reason in plain words, like “You're free Thursday”.",
       "The manager's board puts at-risk shifts first. It shows how many people have seen each offer and groups the reasons people declined. If nobody in the team takes a shift, the manager can offer it to the marketplace in one step.",
-      "A scripted scenario plays a 6 am sick call through to a filled shift. A reset button starts it again.",
+      "A scripted scenario plays a 6 am sick call through to a filled shift. It goes a step at a time, with Next and Back, and Start over begins it again.",
     ],
   },
 ];
@@ -83,27 +83,27 @@ const AFTER_DEMO: readonly Section[] = [
 const STORIES = [
   {
     title: "Fill a sick call (manager).",
-    body: "Press Play sick call. Watch a 6 am shift open on the board, go out to the people who can take it, and move to Filled.",
+    body: "Press Play the 6 am sick call. Mei's 7 am shift opens under At risk, goes out to the people who can take it, and moves to Filled. Press Next to move on, or Back to go back. It stops twice for you: once to accept on Priya's phone, and once to offer a shift to the marketplace.",
   },
   {
     title: "See why an offer fits (worker).",
-    body: "On Priya's phone, read the reason line on each offer. Then open \u201cNot shown to you\u201d to see which shifts were hidden, and why.",
+    body: "Press See the worker's phone. Read the reason line on each of Priya's offers, then open \u201cNot shown to you\u201d to see which shifts were hidden, and why.",
   },
   {
     title: "Accept, then change your mind (worker).",
-    body: "Tap Accept on an offer, then Undo before the 10 seconds run out.",
+    body: "Press Start over, tap Accept on an offer, then Undo before the 10 seconds run out.",
   },
   {
     title: "Decline with a reason (worker).",
-    body: "Decline a shift and pick \u201cAlready busy\u201d. The app offers to mark that time unavailable, and the manager's card groups the reason with the others.",
+    body: "Decline a shift and pick \u201cAlready busy\u201d. The app offers to mark that time unavailable, and the manager's card adds the reason to its count.",
   },
   {
     title: "Lose the race (worker).",
-    body: "Press Step twice, then Someone else accepts. Priya sees \u201cJust filled\u201d and similar shifts, not an error.",
+    body: "Press Start over, then Someone else takes a shift first. Priya sees \u201cJust filled by someone else\u201d, not an error.",
   },
   {
     title: "Rescue an at-risk shift (manager).",
-    body: "On the at-risk card, open \u201cWhy weren't others offered?\u201d, then press Offer to marketplace. Switch the phone to Noor A. to see the offer arrive.",
+    body: "On the at-risk card, open \u201cWhy weren't others offered?\u201d, then press Offer to marketplace. Switch Viewing as to Noor A. to see the offer arrive.",
   },
 ] as const;
 
@@ -179,7 +179,8 @@ export default function RotaPage() {
             </a>
             <p className={styles.note}>
               Works best on a laptop. On a phone you&rsquo;ll see the
-              worker&rsquo;s view only.
+              worker&rsquo;s phone, with a small card showing what the manager
+              sees.
             </p>
           </section>
 
@@ -189,8 +190,8 @@ export default function RotaPage() {
                 Stories to try
               </h2>
               <p className={styles.body}>
-                Each one takes a minute or so. Press Reset to start again at
-                any point.
+                Each one takes a minute or so. Press Start over between
+                stories.
               </p>
               <ol className={styles.stories}>
                 {STORIES.map((story) => (
